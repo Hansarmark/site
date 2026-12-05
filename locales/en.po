@@ -2,358 +2,687 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Hansarmark\n"
+"Last-Translator: Unacceptable Lobster\n"
+"Language-Team: \n"
+"Language: en\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: en\n"
 "X-Native-Name: English\n"
-"Last-Translator: Unacceptable Lobster\n"
-"Language-Team: \n"
 
+#: contribuer.html
 msgid "Contribuer — Hansarmark"
 msgstr "Contribute — Hansarmark"
 
+#: contribuer.html js/layout.js
 msgid "Contribuer"
 msgstr "Contribute"
 
+#: contribuer.html feuille-de-route.html index.html organisation.html
+#: outils/index.html outils/kryptik/index.html
 msgid "Clique pour brouiller"
 msgstr "Click to scramble"
 
-msgid "Chaque outil a son dépôt sur GitHub. Les contributions sont bienvenues : code, documentation, traductions, signalements de bug."
-msgstr "Each tool has its own repository on GitHub. Contributions are welcome: code, documentation, translations, bug reports."
+#: contribuer.html
+msgid ""
+"Chaque outil a son dépôt sur GitHub. Les contributions sont bienvenues : "
+"code, documentation, traductions, signalements de bug."
+msgstr ""
+"Each tool has its own repository on GitHub. Contributions are welcome: code,"
+" documentation, translations, bug reports."
 
+#: contribuer.html
 msgid "GitHub Hansarmark ↗"
 msgstr "Hansarmark on GitHub ↗"
 
+#: contribuer.html
 msgid "Dépôt Kryptik ↗"
 msgstr "Kryptik repository ↗"
 
+#: contribuer.html
 msgid "Par où commencer"
 msgstr "Where to start"
 
-msgid "Code et bugs : ouvre une issue ou une pull request sur le dépôt de l'outil concerné."
-msgstr "Code and bugs: open an issue or a pull request on the repository of the tool concerned."
+#: contribuer.html
+msgid ""
+"Code et bugs : ouvre une issue ou une pull request sur le dépôt de l'outil "
+"concerné."
+msgstr ""
+"Code and bugs: open an issue or a pull request on the repository of the tool"
+" concerned."
 
-msgid "Failles de sécurité : pas d'issue publique, suis les instructions de CONTRIBUTING.md du dépôt."
-msgstr "Security vulnerabilities: no public issue, follow the instructions in the repository's CONTRIBUTING.md."
+#: contribuer.html
+msgid ""
+"Failles de sécurité : pas d'issue publique, suis les instructions de "
+"CONTRIBUTING.md du dépôt."
+msgstr ""
+"Security vulnerabilities: no public issue, follow the instructions in the "
+"repository's CONTRIBUTING.md."
 
-msgid "Le guide de contribution (CONTRIBUTING.md, à la racine du dépôt) explique comment signaler un bug, proposer une amélioration et vérifier tes changements en local."
-msgstr "The contribution guide (CONTRIBUTING.md, at the root of the repository) explains how to report a bug, suggest an improvement and check your changes locally."
+#: contribuer.html
+msgid ""
+"Le guide de contribution (CONTRIBUTING.md, à la racine du dépôt) explique "
+"comment signaler un bug, proposer une amélioration et vérifier tes "
+"changements en local."
+msgstr ""
+"The contribution guide (CONTRIBUTING.md, at the root of the repository) "
+"explains how to report a bug, suggest an improvement and check your changes "
+"locally."
 
+#: contribuer.html
 msgid "Traduire"
 msgstr "Translate"
 
-msgid "Le français est la langue source : chaque texte français du site sert de clé. Pour ajouter une langue, copie locales/hansarmark.pot vers locales/<code>.po, renseigne l'en-tête (Language, X-Native-Name) et traduis les msgstr, à la main ou avec Poedit. La conversion en JSON se fait toute seule dans la CI (tools/po2json.py), et la langue apparaît dans le menu dès que son fichier .po est publié."
-msgstr "French is the source language: each French text on the site serves as a key. To add a language, copy locales/hansarmark.pot to locales/<code>.po, fill in the header (Language, X-Native-Name) and translate the msgstr entries, by hand or with Poedit. The conversion to JSON is done automatically in the CI (tools/po2json.py), and the language shows up in the menu as soon as its .po file is published."
+#: contribuer.html
+msgid ""
+"Le français est la langue source : chaque texte français du site sert de "
+"clé. Pour ajouter une langue, copie locales/hansarmark.pot vers "
+"locales/<code>.po, renseigne l'en-tête (Language, X-Native-Name) et traduis "
+"les msgstr, à la main ou avec Poedit. La conversion en JSON se fait toute "
+"seule dans la CI (tools/po2json.py), et la langue apparaît dans le menu dès "
+"que son fichier .po est publié."
+msgstr ""
+"French is the source language: each French text on the site serves as a key."
+" To add a language, copy locales/hansarmark.pot to locales/<code>.po, fill "
+"in the header (Language, X-Native-Name) and translate the msgstr entries, by"
+" hand or with Poedit. The conversion to JSON is done automatically in the CI"
+" (tools/po2json.py), and the language shows up in the menu as soon as its "
+".po file is published."
 
-msgid "Les variables se notent {nom} : garde-les telles quelles dans la traduction."
-msgstr "Variables are written {nom}: keep them exactly as they are in the translation."
+#: contribuer.html
+msgid ""
+"Les variables se notent {nom} : garde-les telles quelles dans la traduction."
+msgstr ""
+"Variables are written {nom}: keep them exactly as they are in the "
+"translation."
 
+#: feuille-de-route.html
 msgid "Feuille de route — Hansarmark"
 msgstr "Roadmap — Hansarmark"
 
+#: feuille-de-route.html js/layout.js
 msgid "Feuille de route"
 msgstr "Roadmap"
 
-msgid "Un projet à la fois : chaque outil est fini, documenté et testé avant que le suivant ne commence. Les objectifs peuvent bouger, les principes non."
-msgstr "One project at a time: each tool is finished, documented and tested before the next one starts. Goals may shift, principles do not."
+#: feuille-de-route.html
+msgid ""
+"Un projet à la fois : chaque outil est fini, documenté et testé avant que le"
+" suivant ne commence. Les objectifs peuvent bouger, les principes non."
+msgstr ""
+"One project at a time: each tool is finished, documented and tested before "
+"the next one starts. Goals may shift, principles do not."
 
+#: feuille-de-route.html
 msgid "Fil des projets"
 msgstr "Project timeline"
 
+#: feuille-de-route.html
 msgid "Livré"
 msgstr "Delivered"
 
+#: feuille-de-route.html
 msgid "Kryptik — stéganographie LSB"
 msgstr "Kryptik — LSB steganography"
 
-msgid "Cacher un message dans une image, chiffré AES-256-GCM et signable PGP, entièrement dans le navigateur. Livré avec doc, traductions et vérification d'intégrité."
-msgstr "Hide a message in an image, encrypted with AES-256-GCM and PGP-signable, entirely in the browser. Delivered with docs, translations and integrity checking."
+#: feuille-de-route.html
+msgid ""
+"Cacher un message dans une image, chiffré AES-256-GCM et signable PGP, "
+"entièrement dans le navigateur. Livré avec doc, traductions et vérification "
+"d'intégrité."
+msgstr ""
+"Hide a message in an image, encrypted with AES-256-GCM and PGP-signable, "
+"entirely in the browser. Delivered with docs, translations and integrity "
+"checking."
 
+#: feuille-de-route.html
 msgid "En cours"
 msgstr "In progress"
 
+#: feuille-de-route.html
 msgid "Kryptik — téléversement de fichiers"
 msgstr "Kryptik — file upload"
 
-msgid "Cacher un fichier (texte, archive…) et pas seulement du texte tapé. Amélioration de l'accessibilité de la documentation sur mobile."
-msgstr "Hide a file (text, archive…) and not only typed text. Better accessibility of the documentation on mobile."
+#: feuille-de-route.html
+msgid ""
+"Cacher un fichier (texte, archive…) et pas seulement du texte tapé. "
+"Amélioration de l'accessibilité de la documentation sur mobile."
+msgstr ""
+"Hide a file (text, archive…) and not only typed text. Better accessibility "
+"of the documentation on mobile."
 
+#: feuille-de-route.html index.html outils/index.html
 msgid "À venir"
 msgstr "Coming soon"
 
+#: feuille-de-route.html
 msgid "Collectivisation d'outils opensource"
 msgstr "Collectivizing open-source tools"
 
-msgid "Reprendre des outils existants, libres mais délaissés : documentation, maintenance, traductions, empaquetage statique. Les candidats sont étudiés un par un."
-msgstr "Take over existing tools that are free but neglected: documentation, maintenance, translations, static packaging. Candidates are studied one by one."
+#: feuille-de-route.html
+msgid ""
+"Reprendre des outils existants, libres mais délaissés : documentation, "
+"maintenance, traductions, empaquetage statique. Les candidats sont étudiés "
+"un par un."
+msgstr ""
+"Take over existing tools that are free but neglected: documentation, "
+"maintenance, translations, static packaging. Candidates are studied one by "
+"one."
 
+#: feuille-de-route.html
 msgid "Piste"
 msgstr "Idea"
 
+#: feuille-de-route.html
 msgid "Nouvel outil de protection"
 msgstr "New protection tool"
 
-msgid "Même recette : local, statique, auditable, sans compte. Le domaine n'est pas encore arrêté."
-msgstr "Same recipe: local, static, auditable, no account. The domain has not been decided yet."
+#: feuille-de-route.html
+msgid ""
+"Même recette : local, statique, auditable, sans compte. Le domaine n'est pas"
+" encore arrêté."
+msgstr ""
+"Same recipe: local, static, auditable, no account. The domain has not been "
+"decided yet."
 
+#: feuille-de-route.html
 msgid "Ce qu'un projet doit respecter pour entrer"
 msgstr "What a project must meet to be accepted"
 
+#: feuille-de-route.html
 msgid "Fonctionne en local : aucune donnée ne quitte la machine."
 msgstr "Works locally: no data leaves the machine."
 
-msgid "Licence libre (MIT de préférence) et code auditable."
-msgstr "Free license (MIT preferred) and auditable code."
-
+#: feuille-de-route.html
 msgid "Statique : aucun backend, aucun cookie, CSP stricte."
 msgstr "Static: no backend, no cookie, strict CSP."
 
-msgid "Documenté et traduisible : README complet, textes extractibles pour les traductions."
-msgstr "Documented and translatable: complete README, texts that can be extracted for translation."
+#: feuille-de-route.html
+msgid ""
+"Documenté et traduisible : README complet, textes extractibles pour les "
+"traductions."
+msgstr ""
+"Documented and translatable: complete README, texts that can be extracted "
+"for translation."
 
+#: index.html
 msgid "Hansarmark — Outils de protection et de sécurité"
 msgstr "Hansarmark — Protection and security tools"
 
+#: index.html
 msgid "Hansarmark"
 msgstr "Hansarmark"
 
-msgid "Hansarmark produit des outils libres qui permettent de se protéger et de sécuriser, et collectivise progressivement des outils existants en opensource. Chaque outil fonctionne localement, dans ton navigateur : tes données ne quittent jamais ta machine."
-msgstr "Hansarmark builds free tools that help you protect yourself and stay secure, and gradually collectivizes existing open-source tools. Every tool runs locally, in your browser: your data never leaves your machine."
+#: index.html
+msgid ""
+"Hansarmark produit des outils libres qui permettent de se protéger et de "
+"sécuriser, et collectivise progressivement des outils existants en "
+"opensource. Chaque outil fonctionne localement, dans ton navigateur : tes "
+"données ne quittent jamais ta machine."
+msgstr ""
+"Hansarmark builds free tools that help you protect yourself and stay secure,"
+" and gradually collectivizes existing open-source tools. Every tool runs "
+"locally, in your browser: your data never leaves your machine."
 
+#: index.html
 msgid "Découvrir nos outils"
 msgstr "Discover our tools"
 
+#: index.html
 msgid "Le projet"
 msgstr "The project"
 
+#: index.html
 msgid "Nos outils"
 msgstr "Our tools"
 
-msgid "Stéganographie · MIT"
-msgstr "Steganography · MIT"
+#: index.html outils/index.html
+msgid ""
+"Cache un message secret dans une image. Chiffrement AES-256-GCM par mot de "
+"passe, signature PGP optionnelle, tout dans le navigateur."
+msgstr ""
+"Hides a secret message in an image. AES-256-GCM password encryption, "
+"optional PGP signature, all in the browser."
 
-msgid "Cache un message secret dans une image. Chiffrement AES-256-GCM par mot de passe, signature PGP optionnelle, tout dans le navigateur."
-msgstr "Hides a secret message in an image. AES-256-GCM password encryption, optional PGP signature, all in the browser."
-
+#: index.html outils/index.html
 msgid "Explications"
 msgstr "How it works"
 
+#: index.html outils/index.html
 msgid "Ouvrir l'outil ↗"
 msgstr "Open the tool ↗"
 
+#: index.html outils/index.html
 msgid "Collectivisation d'outils existants"
 msgstr "Collectivizing existing tools"
 
-msgid "Reprise et maintien d'outils opensource utiles à la protection du quotidien. Cet emplacement attend le prochain projet."
-msgstr "Taking over and maintaining open-source tools useful for everyday protection. This slot is waiting for the next project."
+#: index.html outils/index.html
+msgid ""
+"Reprise et maintien d'outils opensource utiles à la protection du quotidien."
+" Cet emplacement attend le prochain projet."
+msgstr ""
+"Taking over and maintaining open-source tools useful for everyday "
+"protection. This slot is waiting for the next project."
 
+#: index.html outils/index.html
 msgid "Voir la feuille de route"
 msgstr "See the roadmap"
 
+#: organisation.html
 msgid "L'organisation — Hansarmark"
 msgstr "The organization — Hansarmark"
 
+#: organisation.html js/layout.js
 msgid "L'organisation"
 msgstr "The organization"
 
-msgid "Se protéger ne devrait pas dépendre de personnes en qui tu n'as aucune raison de faire confiance. Hansarmark construit et rassemble des outils de protection et de sécurité qui tournent localement, dont le code est lisible et la licence libre."
-msgstr "Protecting yourself should not depend on people you have no reason to trust. Hansarmark builds and gathers protection and security tools that run locally, with readable code and a free license."
+#: organisation.html
+msgid ""
+"Se protéger ne devrait pas dépendre de personnes en qui tu n'as aucune "
+"raison de faire confiance. Hansarmark construit et rassemble des outils de "
+"protection et de sécurité qui tournent localement, dont le code est lisible "
+"et la licence libre."
+msgstr ""
+"Protecting yourself should not depend on people you have no reason to trust."
+" Hansarmark builds and gathers protection and security tools that run "
+"locally, with readable code and a free license."
 
+#: organisation.html
 msgid "D'où vient le nom ?"
 msgstr "Where does the name come from?"
 
-msgid "Hansarmark, c'est l'idée des marchés de la Hanse. La Hanse était une alliance de villes marchandes du nord de l'Europe : nulle part, mais partout où passaient les routes du commerce. Ce qui faisait tenir ces marchés, ce n'était pas une forteresse : c'étaient des règles communes, des comptoirs, et la confiance entre gens qui ne se connaissaient pas toujours."
-msgstr "Hansarmark comes from the idea of the Hanseatic markets. The Hanse was an alliance of merchant towns in northern Europe: nowhere, yet everywhere the trade routes ran. What held those markets together was not a fortress: it was shared rules, trading posts, and trust between people who did not always know each other."
+#: organisation.html
+msgid ""
+"Hansarmark, c'est l'idée des marchés de la Hanse. La Hanse était une "
+"alliance de villes marchandes du nord de l'Europe : nulle part, mais partout"
+" où passaient les routes du commerce. Ce qui faisait tenir ces marchés, ce "
+"n'était pas une forteresse : c'étaient des règles communes, des comptoirs, "
+"et la confiance entre gens qui ne se connaissaient pas toujours."
+msgstr ""
+"Hansarmark comes from the idea of the Hanseatic markets. The Hanse was an "
+"alliance of merchant towns in northern Europe: nowhere, yet everywhere the "
+"trade routes ran. What held those markets together was not a fortress: it "
+"was shared rules, trading posts, and trust between people who did not always"
+" know each other."
 
-msgid "la ligue marchande : un réseau d'égaux, sans chef, qui protège ses routes et partage ses règles. C'est l'esprit de l'opensource."
-msgstr "the merchant league: a network of equals, with no leader, that protects its routes and shares its rules. That is the spirit of open source."
+#: organisation.html
+msgid ""
+"la ligue marchande : un réseau d'égaux, sans chef, qui protège ses routes et"
+" partage ses règles. C'est l'esprit de l'opensource."
+msgstr ""
+"the merchant league: a network of equals, with no leader, that protects its "
+"routes and shares its rules. That is the spirit of open source."
 
-msgid "le marché, la place d'échange : un endroit où l'on vient chercher de quoi se protéger, sans payer de sa vie privée."
-msgstr "the market, the place of exchange: somewhere you come to find what you need to protect yourself, without paying with your privacy."
+#: organisation.html
+msgid ""
+"le marché, la place d'échange : un endroit où l'on vient chercher de quoi se"
+" protéger, sans payer de sa vie privée."
+msgstr ""
+"the market, the place of exchange: somewhere you come to find what you need "
+"to protect yourself, without paying with your privacy."
 
-msgid "Aujourd'hui, les routes commerciales sont numériques, et ce qui s'y échange ce sont tes données. Hansarmark veut être ce comptoir : une place où l'on trouve des outils de protection honnêtes, gratuits, libres, qui t'appartiennent."
-msgstr "Today the trade routes are digital, and what is traded on them is your data. Hansarmark wants to be that trading post: a place where you find honest, free protection tools that belong to you."
+#: organisation.html
+msgid ""
+"Aujourd'hui, les routes commerciales sont numériques, et ce qui s'y échange "
+"ce sont tes données. Hansarmark veut être ce comptoir : une place où l'on "
+"trouve des outils de protection honnêtes, gratuits, libres, qui "
+"t'appartiennent."
+msgstr ""
+"Today the trade routes are digital, and what is traded on them is your data."
+" Hansarmark wants to be that trading post: a place where you find honest, "
+"free protection tools that belong to you."
 
+#: organisation.html
 msgid "Notre mission"
 msgstr "Our mission"
 
-msgid "Produire des outils qui permettent de se protéger et de sécuriser, sans serveur, sans compte, sans collecte."
-msgstr "Build tools that help people protect themselves and stay secure, with no server, no account, no data collection."
+#: organisation.html
+msgid ""
+"Produire des outils qui permettent de se protéger et de sécuriser, sans "
+"serveur, sans compte, sans collecte."
+msgstr ""
+"Build tools that help people protect themselves and stay secure, with no "
+"server, no account, no data collection."
 
-msgid "Collectiviser (à venir) des outils opensource déjà existants : les reprendre, les documenter, les maintenir, les rendre accessibles."
-msgstr "Collectivize (coming soon) existing open-source tools: take them over, document them, maintain them, make them accessible."
+#: organisation.html
+msgid ""
+"Collectiviser (à venir) des outils opensource déjà existants : les "
+"reprendre, les documenter, les maintenir, les rendre accessibles."
+msgstr ""
+"Collectivize (coming soon) existing open-source tools: take them over, "
+"document them, maintain them, make them accessible."
 
+#: organisation.html
 msgid "Principes"
 msgstr "Principles"
 
+#: organisation.html
 msgid "Tout en local : tes données ne quittent pas ta machine."
 msgstr "Everything local: your data does not leave your machine."
 
+#: organisation.html
 msgid "Libre, auditable par tout le monde."
 msgstr "Free, auditable by everyone."
 
+#: organisation.html
 msgid "Statique : pas de backend, pas de cookie, pas de traceur."
 msgstr "Static: no backend, no cookie, no tracker."
 
+#: organisation.html
 msgid "Accessible : multilingue, utilisable sur mobile."
 msgstr "Accessible: multilingual, usable on mobile."
 
-msgid "texte source"
-msgstr "source text"
-
+#: js/layout.js
 msgid "collectivisation · opensource"
 msgstr "collectivizing · open source"
 
+#: js/layout.js
 msgid "Menu"
 msgstr "Menu"
 
+#: js/layout.js
 msgid "Navigation principale"
 msgstr "Main navigation"
 
+#: js/layout.js
 msgid "Accueil"
 msgstr "Home"
 
+#: js/layout.js outils/index.html
 msgid "Outils"
 msgstr "Tools"
 
-msgid "Des outils qui tournent chez toi, pas chez nous. 100 % statique, 100 % libre."
+#: js/layout.js
+msgid ""
+"Des outils qui tournent chez toi, pas chez nous. 100 % statique, 100 % "
+"libre."
 msgstr "Tools that run at your place, not ours. 100% static, 100% free."
 
+#: js/layout.js
 msgid "Langue"
 msgstr "Language"
 
+#: outils/kryptik/index.html
 msgid "Licence Apache-2.0"
 msgstr "Apache-2.0 license"
 
+#: js/layout.js
 msgid "Site statique, sans cookie, sans traceur."
 msgstr "Static site, no cookies, no trackers."
 
+#: outils/index.html
 msgid "Outils — Hansarmark"
 msgstr "Tools — Hansarmark"
 
-msgid "Chaque outil a sa page de présentation, puis un lien vers l'outil lui-même."
-msgstr "Each tool has its own presentation page, then a link to the tool itself."
+#: outils/index.html
+msgid ""
+"Chaque outil a sa page de présentation, puis un lien vers l'outil lui-même."
+msgstr ""
+"Each tool has its own presentation page, then a link to the tool itself."
 
+#: outils/index.html
 msgid "Tous les outils"
 msgstr "All tools"
 
+#: outils/kryptik/index.html
 msgid "Kryptik — stéganographie LSB dans le navigateur"
 msgstr "Kryptik — LSB steganography in the browser"
 
+#: outils/kryptik/index.html
 msgid "← Tous les outils"
 msgstr "← All tools"
 
+#: outils/kryptik/index.html
 msgid "Kryptik"
 msgstr "Kryptik"
 
+#: outils/kryptik/index.html
 msgid "AES-256-GCM + PGP"
 msgstr "AES-256-GCM + PGP"
 
+#: outils/kryptik/index.html
 msgid "100 % navigateur"
 msgstr "100% browser"
 
+#: outils/kryptik/index.html
 msgid "Multilingue"
 msgstr "Multilingual"
 
-msgid "Cache un message secret dans une image. Kryptik range chaque bit du message dans le dernier bit des canaux rouge, vert et bleu des pixels opaques : à l'œil, l'image est identique. L'image et le texte ne quittent jamais la machine."
-msgstr "Hides a secret message in an image. Kryptik stores each bit of the message in the last bit of the red, green and blue channels of opaque pixels: to the eye, the image looks identical. The image and the text never leave your machine."
+#: outils/kryptik/index.html
+msgid ""
+"Cache un message secret dans une image. Kryptik range chaque bit du message "
+"dans le dernier bit des canaux rouge, vert et bleu des pixels opaques : à "
+"l'œil, l'image est identique. L'image et le texte ne quittent jamais la "
+"machine."
+msgstr ""
+"Hides a secret message in an image. Kryptik stores each bit of the message "
+"in the last bit of the red, green and blue channels of opaque pixels: to the"
+" eye, the image looks identical. The image and the text never leave your "
+"machine."
 
+#: outils/kryptik/index.html
 msgid "Ouvrir Kryptik ↗"
 msgstr "Open Kryptik ↗"
 
+#: outils/kryptik/index.html
 msgid "Dépôt ↗"
 msgstr "Repository ↗"
 
+#: outils/kryptik/index.html
 msgid "Documentation complète ↗"
 msgstr "Full documentation ↗"
 
+#: outils/kryptik/index.html
 msgid "Comment ça marche"
 msgstr "How it works"
 
-msgid "Onglet « Cacher » : choisis une image, écris ton message, ajoute si tu veux un mot de passe et/ou une signature PGP."
-msgstr "“Hide” tab: choose an image, write your message, and optionally add a password and/or a PGP signature."
+#: outils/kryptik/index.html
+msgid ""
+"Onglet « Cacher » : choisis une image, écris ton message, ajoute si tu veux "
+"un mot de passe et/ou une signature PGP."
+msgstr ""
+"“Hide” tab: choose an image, write your message, and optionally add a "
+"password and/or a PGP signature."
 
+#: outils/kryptik/index.html
 msgid "Clique sur « Cacher le message », puis enregistre l'image obtenue."
 msgstr "Click “Hide the message”, then save the resulting image."
 
-msgid "Envoie le fichier tel quel, comme document ou pièce jointe — jamais comme photo (une messagerie la recompresserait et détruirait le message)."
-msgstr "Send the file as it is, as a document or attachment — never as a photo (a messaging app would recompress it and destroy the message)."
+#: outils/kryptik/index.html
+msgid ""
+"Envoie le fichier tel quel, comme document ou pièce jointe — jamais comme "
+"photo (une messagerie la recompresserait et détruirait le message)."
+msgstr ""
+"Send the file as it is, as a document or attachment — never as a photo (a "
+"messaging app would recompress it and destroy the message)."
 
+#: outils/kryptik/index.html
 msgid "Le destinataire ouvre l'onglet « Révéler » et charge l'image."
 msgstr "The recipient opens the “Reveal” tab and loads the image."
 
+#: outils/kryptik/index.html
 msgid "Fonctionnalités"
 msgstr "Features"
 
-msgid "Stéganographie LSB : le message est invisible à l'œil nu, sans altérer l'apparence de l'image."
-msgstr "LSB steganography: the message is invisible to the naked eye and does not alter the image's appearance."
+#: outils/kryptik/index.html
+msgid ""
+"Stéganographie LSB : le message est invisible à l'œil nu, sans altérer "
+"l'apparence de l'image."
+msgstr ""
+"LSB steganography: the message is invisible to the naked eye and does not "
+"alter the image's appearance."
 
-msgid "Chiffrement AES-256-GCM par mot de passe, clé dérivée par PBKDF2-SHA-256 (600 000 itérations, recommandation OWASP 2023), sel et IV aléatoires."
-msgstr "AES-256-GCM password encryption, key derived with PBKDF2-SHA-256 (600,000 iterations, OWASP 2023 recommendation), random salt and IV."
+#: outils/kryptik/index.html
+msgid ""
+"Chiffrement AES-256-GCM par mot de passe, clé dérivée par PBKDF2-SHA-256 "
+"(600 000 itérations, recommandation OWASP 2023), sel et IV aléatoires."
+msgstr ""
+"AES-256-GCM password encryption, key derived with PBKDF2-SHA-256 (600,000 "
+"iterations, OWASP 2023 recommendation), random salt and IV."
 
-msgid "Signature PGP (OpenPGP.js) : le destinataire prouve que le message vient de toi. Génération de paire de clés intégrée."
-msgstr "PGP signature (OpenPGP.js): the recipient can prove the message comes from you. Built-in key pair generation."
+#: outils/kryptik/index.html
+msgid ""
+"Signature PGP (OpenPGP.js) : le destinataire prouve que le message vient de "
+"toi. Génération de paire de clés intégrée."
+msgstr ""
+"PGP signature (OpenPGP.js): the recipient can prove the message comes from "
+"you. Built-in key pair generation."
 
-msgid "Transparence préservée : le canal alpha n'est jamais modifié, les PNG transparents gardent leur fond."
-msgstr "Transparency preserved: the alpha channel is never modified, transparent PNGs keep their background."
+#: outils/kryptik/index.html
+msgid ""
+"Transparence préservée : le canal alpha n'est jamais modifié, les PNG "
+"transparents gardent leur fond."
+msgstr ""
+"Transparency preserved: the alpha channel is never modified, transparent "
+"PNGs keep their background."
 
+#: outils/kryptik/index.html
 msgid "Vérification d'intégrité avant d'enregistrer en BMP, WebP ou TIFF."
 msgstr "Integrity check before saving as BMP, WebP or TIFF."
 
+#: outils/kryptik/index.html
 msgid "Carte des pixels modifiés pour voir ce qui a changé."
 msgstr "Map of modified pixels to see what changed."
 
+#: outils/kryptik/index.html
 msgid "Multilingue : français, anglais, espagnol, espéranto."
 msgstr "Multilingual: French, English, Spanish, Esperanto."
 
-msgid "100 % statique et privé : aucun serveur, aucun cookie, aucune requête réseau, CSP stricte."
-msgstr "100% static and private: no server, no cookie, no network request, strict CSP."
+#: outils/kryptik/index.html
+msgid ""
+"100 % statique et privé : aucun serveur, aucun cookie, aucune requête "
+"réseau, CSP stricte."
+msgstr ""
+"100% static and private: no server, no cookie, no network request, strict "
+"CSP."
 
+#: outils/kryptik/index.html
 msgid "Format technique"
 msgstr "Technical format"
 
-msgid "En-tête de 9 octets : KRY1, un octet de drapeaux (1 = chiffré, 2 = signé), la longueur sur 4 octets, puis les données."
-msgstr "9-byte header: KRY1, one flag byte (1 = encrypted, 2 = signed), the length on 4 bytes, then the data."
+#: outils/kryptik/index.html
+msgid ""
+"En-tête de 9 octets : KRY1, un octet de drapeaux (1 = chiffré, 2 = signé), "
+"la longueur sur 4 octets, puis les données."
+msgstr ""
+"9-byte header: KRY1, one flag byte (1 = encrypted, 2 = signed), the length "
+"on 4 bytes, then the data."
 
-msgid "Les bits sont écrits dans le bit de poids faible des canaux rouge, vert et bleu des pixels totalement opaques, pixel par pixel ; le canal alpha n'est jamais modifié."
-msgstr "Bits are written into the least significant bit of the red, green and blue channels of fully opaque pixels, pixel by pixel; the alpha channel is never modified."
+#: outils/kryptik/index.html
+msgid ""
+"Les bits sont écrits dans le bit de poids faible des canaux rouge, vert et "
+"bleu des pixels totalement opaques, pixel par pixel ; le canal alpha n'est "
+"jamais modifié."
+msgstr ""
+"Bits are written into the least significant bit of the red, green and blue "
+"channels of fully opaque pixels, pixel by pixel; the alpha channel is never "
+"modified."
 
-msgid "Capacité : 3 bits par pixel opaque. Une image de 1000 × 1000 pixels peut contenir environ 375 Ko de message."
-msgstr "Capacity: 3 bits per opaque pixel. A 1000 × 1000 pixel image can hold about 375 KB of message."
+#: outils/kryptik/index.html
+msgid ""
+"Capacité : 3 bits par pixel opaque. Une image de 1000 × 1000 pixels peut "
+"contenir environ 375 Ko de message."
+msgstr ""
+"Capacity: 3 bits per opaque pixel. A 1000 × 1000 pixel image can hold about "
+"375 KB of message."
 
-msgid "Formats de sortie sans perte uniquement (PNG, BMP, WebP, TIFF), avec relecture et vérification avant enregistrement."
-msgstr "Lossless output formats only (PNG, BMP, WebP, TIFF), with read-back and verification before saving."
+#: outils/kryptik/index.html
+msgid ""
+"Formats de sortie sans perte uniquement (PNG, BMP, WebP, TIFF), avec "
+"relecture et vérification avant enregistrement."
+msgstr ""
+"Lossless output formats only (PNG, BMP, WebP, TIFF), with read-back and "
+"verification before saving."
 
+#: outils/kryptik/index.html
 msgid "Limites à connaître"
 msgstr "Limitations to know about"
 
-msgid "La stéganographie LSB cache le message à l'œil, pas à une analyse statistique : pour un secret important, mets toujours un mot de passe. Et n'envoie jamais l'image en mode « photo compressée »."
-msgstr "LSB steganography hides the message from the eye, not from statistical analysis: for an important secret, always set a password. And never send the image in “compressed photo” mode."
+#: outils/kryptik/index.html
+msgid ""
+"La stéganographie LSB cache le message à l'œil, pas à une analyse "
+"statistique : pour un secret important, mets toujours un mot de passe. Et "
+"n'envoie jamais l'image en mode « photo compressée »."
+msgstr ""
+"LSB steganography hides the message from the eye, not from statistical "
+"analysis: for an important secret, always set a password. And never send the"
+" image in “compressed photo” mode."
 
+#: outils/kryptik/index.html
 msgid "Questions fréquentes"
 msgstr "Frequently asked questions"
 
+#: outils/kryptik/index.html
 msgid "Est-ce que Kryptik envoie mes données quelque part ?"
 msgstr "Does Kryptik send my data anywhere?"
 
-msgid "Non. Aucun serveur, aucun cookie, aucune requête réseau en dehors du chargement de la page et des fichiers de langue. Le chiffrement utilise Web Crypto, donc un contexte HTTPS ou localhost."
-msgstr "No. No server, no cookie, no network request other than loading the page and the language files. Encryption uses Web Crypto, so it needs an HTTPS or localhost context."
+#: outils/kryptik/index.html
+msgid ""
+"Non. Aucun serveur, aucun cookie, aucune requête réseau en dehors du "
+"chargement de la page et des fichiers de langue. Le chiffrement utilise Web "
+"Crypto, donc un contexte HTTPS ou localhost."
+msgstr ""
+"No. No server, no cookie, no network request other than loading the page and"
+" the language files. Encryption uses Web Crypto, so it needs an HTTPS or "
+"localhost context."
 
+#: outils/kryptik/index.html
 msgid "Pourquoi mon message est-il détruit après envoi ?"
 msgstr "Why is my message destroyed after sending?"
 
-msgid "Les messageries recompressent les images envoyées « comme des photos ». Envoie toujours le fichier comme document ou pièce jointe, sans recompression."
-msgstr "Messaging apps recompress images sent “as photos”. Always send the file as a document or attachment, without recompression."
+#: outils/kryptik/index.html
+msgid ""
+"Les messageries recompressent les images envoyées « comme des photos ». "
+"Envoie toujours le fichier comme document ou pièce jointe, sans "
+"recompression."
+msgstr ""
+"Messaging apps recompress images sent “as photos”. Always send the file as a"
+" document or attachment, without recompression."
 
+#: outils/kryptik/index.html
 msgid "Un mot de passe est-il vraiment nécessaire ?"
 msgstr "Is a password really necessary?"
 
-msgid "Oui, pour un secret important : le LSB résiste à l'œil, pas à une analyse statistique des bits de poids faible. Le chiffrement AES-256-GCM rend les données indistinguables d'un bruit aléatoire."
-msgstr "Yes, for an important secret: LSB holds up to the eye, not to a statistical analysis of the least significant bits. AES-256-GCM encryption makes the data indistinguishable from random noise."
+#: outils/kryptik/index.html
+msgid ""
+"Oui, pour un secret important : le LSB résiste à l'œil, pas à une analyse "
+"statistique des bits de poids faible. Le chiffrement AES-256-GCM rend les "
+"données indistinguables d'un bruit aléatoire."
+msgstr ""
+"Yes, for an important secret: LSB holds up to the eye, not to a statistical "
+"analysis of the least significant bits. AES-256-GCM encryption makes the "
+"data indistinguishable from random noise."
 
+#: outils/kryptik/index.html
 msgid "À quoi sert la signature PGP ?"
 msgstr "What is the PGP signature for?"
 
-msgid "Elle permet au destinataire de prouver que le message vient bien de ta clé, pas d'un imitateur. Kryptik intègre la génération de paire de clés et la vérification via OpenPGP.js."
-msgstr "It lets the recipient prove that the message really comes from your key, not from an impersonator. Kryptik includes key pair generation and verification via OpenPGP.js."
+#: outils/kryptik/index.html
+msgid ""
+"Elle permet au destinataire de prouver que le message vient bien de ta clé, "
+"pas d'un imitateur. Kryptik intègre la génération de paire de clés et la "
+"vérification via OpenPGP.js."
+msgstr ""
+"It lets the recipient prove that the message really comes from your key, not"
+" from an impersonator. Kryptik includes key pair generation and verification"
+" via OpenPGP.js."
+
+#: feuille-de-route.html
+msgid "Licence libre et code auditable."
+msgstr "Free license and auditable code."
+
+#: index.html outils/index.html
+msgid "Stéganographie · Apache-2.0"
+msgstr "Steganography · Apache-2.0"
+
+#: js/layout.js
+msgid "Licence MIT"
+msgstr "MIT license"
+
+#~ msgid "Licence libre (MIT de préférence) et code auditable."
+#~ msgstr "Free license (MIT preferred) and auditable code."
+
+#~ msgid "Stéganographie · MIT"
+#~ msgstr "Steganography · MIT"
+
+#~ msgid "texte source"
+#~ msgstr "source text"

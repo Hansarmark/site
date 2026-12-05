@@ -7,8 +7,6 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: \n"
 "X-Native-Name: \n"
-"Last-Translator: \n"
-"Language-Team: \n"
 
 #: contribuer.html
 msgid "Contribuer — Hansarmark"
@@ -135,7 +133,7 @@ msgid "Fonctionne en local : aucune donnée ne quitte la machine."
 msgstr ""
 
 #: feuille-de-route.html
-msgid "Licence libre (MIT de préférence) et code auditable."
+msgid "Licence libre et code auditable."
 msgstr ""
 
 #: feuille-de-route.html
@@ -171,7 +169,7 @@ msgid "Nos outils"
 msgstr ""
 
 #: index.html outils/index.html
-msgid "Stéganographie · MIT"
+msgid "Stéganographie · Apache-2.0"
 msgstr ""
 
 #: index.html outils/index.html
@@ -262,10 +260,6 @@ msgstr ""
 msgid "Accessible : multilingue, utilisable sur mobile."
 msgstr ""
 
-#: js/i18n.js
-msgid "texte source"
-msgstr ""
-
 #: js/layout.js
 msgid "collectivisation · opensource"
 msgstr ""
@@ -294,8 +288,8 @@ msgstr ""
 msgid "Langue"
 msgstr ""
 
-#: js/layout.js outils/kryptik/index.html
-msgid "Licence Apache-2.0"
+#: js/layout.js
+msgid "Licence MIT"
 msgstr ""
 
 #: js/layout.js
@@ -324,6 +318,10 @@ msgstr ""
 
 #: outils/kryptik/index.html
 msgid "Kryptik"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Licence Apache-2.0"
 msgstr ""
 
 #: outils/kryptik/index.html

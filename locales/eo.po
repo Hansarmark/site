@@ -2,358 +2,683 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Hansarmark\n"
+"Last-Translator: Unacceptable Lobster\n"
+"Language-Team: \n"
+"Language: eo\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: eo\n"
 "X-Native-Name: Esperanto\n"
-"Last-Translator: Unacceptable Lobster\n"
-"Language-Team: \n"
 
+#: contribuer.html
 msgid "Contribuer — Hansarmark"
 msgstr "Kontribui — Hansarmark"
 
+#: contribuer.html js/layout.js
 msgid "Contribuer"
 msgstr "Kontribui"
 
+#: contribuer.html feuille-de-route.html index.html organisation.html
+#: outils/index.html outils/kryptik/index.html
 msgid "Clique pour brouiller"
 msgstr "Alklaku por miksi"
 
-msgid "Chaque outil a son dépôt sur GitHub. Les contributions sont bienvenues : code, documentation, traductions, signalements de bug."
-msgstr "Ĉiu ilo havas sian deponejon ĉe GitHub. Kontribuoj estas bonvenaj: kodo, dokumentaro, tradukoj, raportoj de eraroj."
+#: contribuer.html
+msgid ""
+"Chaque outil a son dépôt sur GitHub. Les contributions sont bienvenues : "
+"code, documentation, traductions, signalements de bug."
+msgstr ""
+"Ĉiu ilo havas sian deponejon ĉe GitHub. Kontribuoj estas bonvenaj: kodo, "
+"dokumentaro, tradukoj, raportoj de eraroj."
 
+#: contribuer.html
 msgid "GitHub Hansarmark ↗"
 msgstr "Hansarmark ĉe GitHub ↗"
 
+#: contribuer.html
 msgid "Dépôt Kryptik ↗"
 msgstr "Deponejo de Kryptik ↗"
 
+#: contribuer.html
 msgid "Par où commencer"
 msgstr "De kie komenci"
 
-msgid "Code et bugs : ouvre une issue ou une pull request sur le dépôt de l'outil concerné."
-msgstr "Kodo kaj eraroj: malfermu «issue» aŭ «pull request» en la deponejo de la koncerna ilo."
+#: contribuer.html
+msgid ""
+"Code et bugs : ouvre une issue ou une pull request sur le dépôt de l'outil "
+"concerné."
+msgstr ""
+"Kodo kaj eraroj: malfermu «issue» aŭ «pull request» en la deponejo de la "
+"koncerna ilo."
 
-msgid "Failles de sécurité : pas d'issue publique, suis les instructions de CONTRIBUTING.md du dépôt."
-msgstr "Sekurecaj vundeblecoj: neniu publika «issue», sekvu la instrukciojn de CONTRIBUTING.md en la deponejo."
+#: contribuer.html
+msgid ""
+"Failles de sécurité : pas d'issue publique, suis les instructions de "
+"CONTRIBUTING.md du dépôt."
+msgstr ""
+"Sekurecaj vundeblecoj: neniu publika «issue», sekvu la instrukciojn de "
+"CONTRIBUTING.md en la deponejo."
 
-msgid "Le guide de contribution (CONTRIBUTING.md, à la racine du dépôt) explique comment signaler un bug, proposer une amélioration et vérifier tes changements en local."
-msgstr "La gvidilo pri kontribuado (CONTRIBUTING.md, en la radiko de la deponejo) klarigas kiel raporti eraron, proponi plibonigon kaj kontroli viajn ŝanĝojn loke."
+#: contribuer.html
+msgid ""
+"Le guide de contribution (CONTRIBUTING.md, à la racine du dépôt) explique "
+"comment signaler un bug, proposer une amélioration et vérifier tes "
+"changements en local."
+msgstr ""
+"La gvidilo pri kontribuado (CONTRIBUTING.md, en la radiko de la deponejo) "
+"klarigas kiel raporti eraron, proponi plibonigon kaj kontroli viajn ŝanĝojn "
+"loke."
 
+#: contribuer.html
 msgid "Traduire"
 msgstr "Traduki"
 
-msgid "Le français est la langue source : chaque texte français du site sert de clé. Pour ajouter une langue, copie locales/hansarmark.pot vers locales/<code>.po, renseigne l'en-tête (Language, X-Native-Name) et traduis les msgstr, à la main ou avec Poedit. La conversion en JSON se fait toute seule dans la CI (tools/po2json.py), et la langue apparaît dans le menu dès que son fichier .po est publié."
-msgstr "La franca estas la fontlingvo: ĉiu franca teksto de la retejo servas kiel ŝlosilo. Por aldoni lingvon, kopiu locales/hansarmark.pot al locales/<code>.po, plenigu la kapon (Language, X-Native-Name) kaj traduku la msgstr-ojn, permane aŭ per Poedit. La konvertiĝo al JSON okazas aŭtomate en la CI (tools/po2json.py), kaj la lingvo aperas en la menuo tuj kiam ĝia .po-dosiero estas publikigita."
+#: contribuer.html
+msgid ""
+"Le français est la langue source : chaque texte français du site sert de "
+"clé. Pour ajouter une langue, copie locales/hansarmark.pot vers "
+"locales/<code>.po, renseigne l'en-tête (Language, X-Native-Name) et traduis "
+"les msgstr, à la main ou avec Poedit. La conversion en JSON se fait toute "
+"seule dans la CI (tools/po2json.py), et la langue apparaît dans le menu dès "
+"que son fichier .po est publié."
+msgstr ""
+"La franca estas la fontlingvo: ĉiu franca teksto de la retejo servas kiel "
+"ŝlosilo. Por aldoni lingvon, kopiu locales/hansarmark.pot al "
+"locales/<code>.po, plenigu la kapon (Language, X-Native-Name) kaj traduku la"
+" msgstr-ojn, permane aŭ per Poedit. La konvertiĝo al JSON okazas aŭtomate en"
+" la CI (tools/po2json.py), kaj la lingvo aperas en la menuo tuj kiam ĝia "
+".po-dosiero estas publikigita."
 
-msgid "Les variables se notent {nom} : garde-les telles quelles dans la traduction."
+#: contribuer.html
+msgid ""
+"Les variables se notent {nom} : garde-les telles quelles dans la traduction."
 msgstr "La variabloj skribiĝas {nom}: lasu ilin ĝuste tiaj en la traduko."
 
+#: feuille-de-route.html
 msgid "Feuille de route — Hansarmark"
 msgstr "Vojmapo — Hansarmark"
 
+#: feuille-de-route.html js/layout.js
 msgid "Feuille de route"
 msgstr "Vojmapo"
 
-msgid "Un projet à la fois : chaque outil est fini, documenté et testé avant que le suivant ne commence. Les objectifs peuvent bouger, les principes non."
-msgstr "Unu projekto samtempe: ĉiu ilo estas finita, dokumentita kaj testita antaŭ ol la sekva komenciĝas. La celoj povas ŝanĝiĝi, la principoj ne."
+#: feuille-de-route.html
+msgid ""
+"Un projet à la fois : chaque outil est fini, documenté et testé avant que le"
+" suivant ne commence. Les objectifs peuvent bouger, les principes non."
+msgstr ""
+"Unu projekto samtempe: ĉiu ilo estas finita, dokumentita kaj testita antaŭ "
+"ol la sekva komenciĝas. La celoj povas ŝanĝiĝi, la principoj ne."
 
+#: feuille-de-route.html
 msgid "Fil des projets"
 msgstr "Projekta tempolinio"
 
+#: feuille-de-route.html
 msgid "Livré"
 msgstr "Liverita"
 
+#: feuille-de-route.html
 msgid "Kryptik — stéganographie LSB"
 msgstr "Kryptik — LSB-steganografio"
 
-msgid "Cacher un message dans une image, chiffré AES-256-GCM et signable PGP, entièrement dans le navigateur. Livré avec doc, traductions et vérification d'intégrité."
-msgstr "Kaŝi mesaĝon en bildo, ĉifritan per AES-256-GCM kaj PGP-subskribeblan, tute en la retumilo. Liverita kun dokumentaro, tradukoj kaj kontrolo de integreco."
+#: feuille-de-route.html
+msgid ""
+"Cacher un message dans une image, chiffré AES-256-GCM et signable PGP, "
+"entièrement dans le navigateur. Livré avec doc, traductions et vérification "
+"d'intégrité."
+msgstr ""
+"Kaŝi mesaĝon en bildo, ĉifritan per AES-256-GCM kaj PGP-subskribeblan, tute "
+"en la retumilo. Liverita kun dokumentaro, tradukoj kaj kontrolo de "
+"integreco."
 
+#: feuille-de-route.html
 msgid "En cours"
 msgstr "En progreso"
 
+#: feuille-de-route.html
 msgid "Kryptik — téléversement de fichiers"
 msgstr "Kryptik — alŝuto de dosieroj"
 
-msgid "Cacher un fichier (texte, archive…) et pas seulement du texte tapé. Amélioration de l'accessibilité de la documentation sur mobile."
-msgstr "Kaŝi dosieron (teksto, arkivo…) kaj ne nur tajpitan tekston. Plibonigo de la alirebleco de la dokumentaro en poŝtelefono."
+#: feuille-de-route.html
+msgid ""
+"Cacher un fichier (texte, archive…) et pas seulement du texte tapé. "
+"Amélioration de l'accessibilité de la documentation sur mobile."
+msgstr ""
+"Kaŝi dosieron (teksto, arkivo…) kaj ne nur tajpitan tekston. Plibonigo de la"
+" alirebleco de la dokumentaro en poŝtelefono."
 
+#: feuille-de-route.html index.html outils/index.html
 msgid "À venir"
 msgstr "Venonta"
 
+#: feuille-de-route.html
 msgid "Collectivisation d'outils opensource"
 msgstr "Kolektivigo de malfermitkodaj iloj"
 
-msgid "Reprendre des outils existants, libres mais délaissés : documentation, maintenance, traductions, empaquetage statique. Les candidats sont étudiés un par un."
-msgstr "Transpreni ekzistantajn ilojn, liberajn sed forlasitajn: dokumentaro, prizorgado, tradukoj, statika pakado. La kandidatoj estas ekzamenataj unu post la alia."
+#: feuille-de-route.html
+msgid ""
+"Reprendre des outils existants, libres mais délaissés : documentation, "
+"maintenance, traductions, empaquetage statique. Les candidats sont étudiés "
+"un par un."
+msgstr ""
+"Transpreni ekzistantajn ilojn, liberajn sed forlasitajn: dokumentaro, "
+"prizorgado, tradukoj, statika pakado. La kandidatoj estas ekzamenataj unu "
+"post la alia."
 
+#: feuille-de-route.html
 msgid "Piste"
 msgstr "Ideo"
 
+#: feuille-de-route.html
 msgid "Nouvel outil de protection"
 msgstr "Nova protekta ilo"
 
-msgid "Même recette : local, statique, auditable, sans compte. Le domaine n'est pas encore arrêté."
-msgstr "Sama recepto: loka, statika, kontrolebla, sen konto. La fako ankoraŭ ne estas decidita."
+#: feuille-de-route.html
+msgid ""
+"Même recette : local, statique, auditable, sans compte. Le domaine n'est pas"
+" encore arrêté."
+msgstr ""
+"Sama recepto: loka, statika, kontrolebla, sen konto. La fako ankoraŭ ne "
+"estas decidita."
 
+#: feuille-de-route.html
 msgid "Ce qu'un projet doit respecter pour entrer"
 msgstr "Kion projekto devas plenumi por esti akceptita"
 
+#: feuille-de-route.html
 msgid "Fonctionne en local : aucune donnée ne quitte la machine."
 msgstr "Funkcias loke: neniu datumo forlasas la maŝinon."
 
-msgid "Licence libre (MIT de préférence) et code auditable."
-msgstr "Libera permesilo (prefere MIT) kaj kontrolebla kodo."
-
+#: feuille-de-route.html
 msgid "Statique : aucun backend, aucun cookie, CSP stricte."
 msgstr "Statika: neniu backend, neniu kuketo, strikta CSP."
 
-msgid "Documenté et traduisible : README complet, textes extractibles pour les traductions."
-msgstr "Dokumentita kaj tradukebla: kompleta README, tekstoj ĉerpeblaj por tradukoj."
+#: feuille-de-route.html
+msgid ""
+"Documenté et traduisible : README complet, textes extractibles pour les "
+"traductions."
+msgstr ""
+"Dokumentita kaj tradukebla: kompleta README, tekstoj ĉerpeblaj por tradukoj."
 
+#: index.html
 msgid "Hansarmark — Outils de protection et de sécurité"
 msgstr "Hansarmark — Iloj de protekto kaj sekureco"
 
+#: index.html
 msgid "Hansarmark"
 msgstr "Hansarmark"
 
-msgid "Hansarmark produit des outils libres qui permettent de se protéger et de sécuriser, et collectivise progressivement des outils existants en opensource. Chaque outil fonctionne localement, dans ton navigateur : tes données ne quittent jamais ta machine."
-msgstr "Hansarmark produktas liberajn ilojn, kiuj ebligas protekti sin kaj sekurigi, kaj iom post iom kolektivigas ekzistantajn malfermitkodajn ilojn. Ĉiu ilo funkcias loke, en via retumilo: viaj datumoj neniam forlasas vian maŝinon."
+#: index.html
+msgid ""
+"Hansarmark produit des outils libres qui permettent de se protéger et de "
+"sécuriser, et collectivise progressivement des outils existants en "
+"opensource. Chaque outil fonctionne localement, dans ton navigateur : tes "
+"données ne quittent jamais ta machine."
+msgstr ""
+"Hansarmark produktas liberajn ilojn, kiuj ebligas protekti sin kaj sekurigi,"
+" kaj iom post iom kolektivigas ekzistantajn malfermitkodajn ilojn. Ĉiu ilo "
+"funkcias loke, en via retumilo: viaj datumoj neniam forlasas vian maŝinon."
 
+#: index.html
 msgid "Découvrir nos outils"
 msgstr "Malkovru niajn ilojn"
 
+#: index.html
 msgid "Le projet"
 msgstr "La projekto"
 
+#: index.html
 msgid "Nos outils"
 msgstr "Niaj iloj"
 
-msgid "Stéganographie · MIT"
-msgstr "Steganografio · MIT"
+#: index.html outils/index.html
+msgid ""
+"Cache un message secret dans une image. Chiffrement AES-256-GCM par mot de "
+"passe, signature PGP optionnelle, tout dans le navigateur."
+msgstr ""
+"Kaŝas sekretan mesaĝon en bildo. AES-256-GCM-ĉifrado per pasvorto, laŭvola "
+"PGP-subskribo, ĉio en la retumilo."
 
-msgid "Cache un message secret dans une image. Chiffrement AES-256-GCM par mot de passe, signature PGP optionnelle, tout dans le navigateur."
-msgstr "Kaŝas sekretan mesaĝon en bildo. AES-256-GCM-ĉifrado per pasvorto, laŭvola PGP-subskribo, ĉio en la retumilo."
-
+#: index.html outils/index.html
 msgid "Explications"
 msgstr "Klarigoj"
 
+#: index.html outils/index.html
 msgid "Ouvrir l'outil ↗"
 msgstr "Malfermi la ilon ↗"
 
+#: index.html outils/index.html
 msgid "Collectivisation d'outils existants"
 msgstr "Kolektivigo de ekzistantaj iloj"
 
-msgid "Reprise et maintien d'outils opensource utiles à la protection du quotidien. Cet emplacement attend le prochain projet."
-msgstr "Transpreno kaj prizorgado de malfermitkodaj iloj utilaj por ĉiutaga protekto. Ĉi tiu loko atendas la sekvan projekton."
+#: index.html outils/index.html
+msgid ""
+"Reprise et maintien d'outils opensource utiles à la protection du quotidien."
+" Cet emplacement attend le prochain projet."
+msgstr ""
+"Transpreno kaj prizorgado de malfermitkodaj iloj utilaj por ĉiutaga "
+"protekto. Ĉi tiu loko atendas la sekvan projekton."
 
+#: index.html outils/index.html
 msgid "Voir la feuille de route"
 msgstr "Vidi la vojmapon"
 
+#: organisation.html
 msgid "L'organisation — Hansarmark"
 msgstr "La organizo — Hansarmark"
 
+#: organisation.html js/layout.js
 msgid "L'organisation"
 msgstr "La organizo"
 
-msgid "Se protéger ne devrait pas dépendre de personnes en qui tu n'as aucune raison de faire confiance. Hansarmark construit et rassemble des outils de protection et de sécurité qui tournent localement, dont le code est lisible et la licence libre."
-msgstr "Protekti sin ne devus dependi de homoj, kiujn vi havas neniun kialon fidi. Hansarmark konstruas kaj kunigas ilojn de protekto kaj sekureco, kiuj funkcias loke, kun legebla kodo kaj libera permesilo."
+#: organisation.html
+msgid ""
+"Se protéger ne devrait pas dépendre de personnes en qui tu n'as aucune "
+"raison de faire confiance. Hansarmark construit et rassemble des outils de "
+"protection et de sécurité qui tournent localement, dont le code est lisible "
+"et la licence libre."
+msgstr ""
+"Protekti sin ne devus dependi de homoj, kiujn vi havas neniun kialon fidi. "
+"Hansarmark konstruas kaj kunigas ilojn de protekto kaj sekureco, kiuj "
+"funkcias loke, kun legebla kodo kaj libera permesilo."
 
+#: organisation.html
 msgid "D'où vient le nom ?"
 msgstr "El kie venas la nomo?"
 
-msgid "Hansarmark, c'est l'idée des marchés de la Hanse. La Hanse était une alliance de villes marchandes du nord de l'Europe : nulle part, mais partout où passaient les routes du commerce. Ce qui faisait tenir ces marchés, ce n'était pas une forteresse : c'étaient des règles communes, des comptoirs, et la confiance entre gens qui ne se connaissaient pas toujours."
-msgstr "Hansarmark venas de la ideo de la hanzaj merkatoj. La Hanzo estis alianco de komercaj urboj en norda Eŭropo: nenie, sed ĉie kie pasis la komercaj vojoj. Tio, kio tenis kune tiujn merkatojn, ne estis fortikaĵo, sed komunaj reguloj, komercejoj, kaj fido inter homoj, kiuj ne ĉiam konis sin reciproke."
+#: organisation.html
+msgid ""
+"Hansarmark, c'est l'idée des marchés de la Hanse. La Hanse était une "
+"alliance de villes marchandes du nord de l'Europe : nulle part, mais partout"
+" où passaient les routes du commerce. Ce qui faisait tenir ces marchés, ce "
+"n'était pas une forteresse : c'étaient des règles communes, des comptoirs, "
+"et la confiance entre gens qui ne se connaissaient pas toujours."
+msgstr ""
+"Hansarmark venas de la ideo de la hanzaj merkatoj. La Hanzo estis alianco de"
+" komercaj urboj en norda Eŭropo: nenie, sed ĉie kie pasis la komercaj vojoj."
+" Tio, kio tenis kune tiujn merkatojn, ne estis fortikaĵo, sed komunaj "
+"reguloj, komercejoj, kaj fido inter homoj, kiuj ne ĉiam konis sin reciproke."
 
-msgid "la ligue marchande : un réseau d'égaux, sans chef, qui protège ses routes et partage ses règles. C'est l'esprit de l'opensource."
-msgstr "la komerca ligo: reto de egaluloj, sen estro, kiu protektas siajn vojojn kaj kunhavas siajn regulojn. Tio estas la spirito de malfermita kodo."
+#: organisation.html
+msgid ""
+"la ligue marchande : un réseau d'égaux, sans chef, qui protège ses routes et"
+" partage ses règles. C'est l'esprit de l'opensource."
+msgstr ""
+"la komerca ligo: reto de egaluloj, sen estro, kiu protektas siajn vojojn kaj"
+" kunhavas siajn regulojn. Tio estas la spirito de malfermita kodo."
 
-msgid "le marché, la place d'échange : un endroit où l'on vient chercher de quoi se protéger, sans payer de sa vie privée."
-msgstr "la merkato, la interŝanĝa loko: loko kien oni venas serĉi rimedojn por protekti sin, sen pagi per sia privateco."
+#: organisation.html
+msgid ""
+"le marché, la place d'échange : un endroit où l'on vient chercher de quoi se"
+" protéger, sans payer de sa vie privée."
+msgstr ""
+"la merkato, la interŝanĝa loko: loko kien oni venas serĉi rimedojn por "
+"protekti sin, sen pagi per sia privateco."
 
-msgid "Aujourd'hui, les routes commerciales sont numériques, et ce qui s'y échange ce sont tes données. Hansarmark veut être ce comptoir : une place où l'on trouve des outils de protection honnêtes, gratuits, libres, qui t'appartiennent."
-msgstr "Hodiaŭ la komercaj vojoj estas ciferecaj, kaj tio, kio sur ili interŝanĝiĝas, estas viaj datumoj. Hansarmark volas esti tiu komercejo: loko kie oni trovas honestajn, senpagajn, liberajn protektajn ilojn, kiuj apartenas al vi."
+#: organisation.html
+msgid ""
+"Aujourd'hui, les routes commerciales sont numériques, et ce qui s'y échange "
+"ce sont tes données. Hansarmark veut être ce comptoir : une place où l'on "
+"trouve des outils de protection honnêtes, gratuits, libres, qui "
+"t'appartiennent."
+msgstr ""
+"Hodiaŭ la komercaj vojoj estas ciferecaj, kaj tio, kio sur ili "
+"interŝanĝiĝas, estas viaj datumoj. Hansarmark volas esti tiu komercejo: loko"
+" kie oni trovas honestajn, senpagajn, liberajn protektajn ilojn, kiuj "
+"apartenas al vi."
 
+#: organisation.html
 msgid "Notre mission"
 msgstr "Nia misio"
 
-msgid "Produire des outils qui permettent de se protéger et de sécuriser, sans serveur, sans compte, sans collecte."
-msgstr "Produkti ilojn, kiuj ebligas al homoj protekti sin kaj sekurigi, sen servilo, sen konto, sen kolektado de datumoj."
+#: organisation.html
+msgid ""
+"Produire des outils qui permettent de se protéger et de sécuriser, sans "
+"serveur, sans compte, sans collecte."
+msgstr ""
+"Produkti ilojn, kiuj ebligas al homoj protekti sin kaj sekurigi, sen "
+"servilo, sen konto, sen kolektado de datumoj."
 
-msgid "Collectiviser (à venir) des outils opensource déjà existants : les reprendre, les documenter, les maintenir, les rendre accessibles."
-msgstr "Kolektivigi (baldaŭ) jam ekzistantajn malfermitkodajn ilojn: transpreni ilin, dokumenti ilin, prizorgi ilin, fari ilin alireblaj."
+#: organisation.html
+msgid ""
+"Collectiviser (à venir) des outils opensource déjà existants : les "
+"reprendre, les documenter, les maintenir, les rendre accessibles."
+msgstr ""
+"Kolektivigi (baldaŭ) jam ekzistantajn malfermitkodajn ilojn: transpreni "
+"ilin, dokumenti ilin, prizorgi ilin, fari ilin alireblaj."
 
+#: organisation.html
 msgid "Principes"
 msgstr "Principoj"
 
+#: organisation.html
 msgid "Tout en local : tes données ne quittent pas ta machine."
 msgstr "Ĉio loke: viaj datumoj ne forlasas vian maŝinon."
 
+#: organisation.html
 msgid "Libre, auditable par tout le monde."
 msgstr "Libera, kontrolebla de ĉiuj."
 
+#: organisation.html
 msgid "Statique : pas de backend, pas de cookie, pas de traceur."
 msgstr "Statika: neniu backend, neniu kuketo, neniu spurilo."
 
+#: organisation.html
 msgid "Accessible : multilingue, utilisable sur mobile."
 msgstr "Alirebla: plurlingva, uzebla en poŝtelefono."
 
-msgid "texte source"
-msgstr "fonta teksto"
-
+#: js/layout.js
 msgid "collectivisation · opensource"
 msgstr "kolektivigo · malfermita kodo"
 
+#: js/layout.js
 msgid "Menu"
 msgstr "Menuo"
 
+#: js/layout.js
 msgid "Navigation principale"
 msgstr "Ĉefa navigado"
 
+#: js/layout.js
 msgid "Accueil"
 msgstr "Hejmo"
 
+#: js/layout.js outils/index.html
 msgid "Outils"
 msgstr "Iloj"
 
-msgid "Des outils qui tournent chez toi, pas chez nous. 100 % statique, 100 % libre."
+#: js/layout.js
+msgid ""
+"Des outils qui tournent chez toi, pas chez nous. 100 % statique, 100 % "
+"libre."
 msgstr "Iloj, kiuj funkcias ĉe vi, ne ĉe ni. 100 % statika, 100 % libera."
 
+#: js/layout.js
 msgid "Langue"
 msgstr "Lingvo"
 
+#: outils/kryptik/index.html
 msgid "Licence Apache-2.0"
 msgstr "Permesilo Apache-2.0"
 
+#: js/layout.js
 msgid "Site statique, sans cookie, sans traceur."
 msgstr "Statika retejo, sen kuketoj, sen spuriloj."
 
+#: outils/index.html
 msgid "Outils — Hansarmark"
 msgstr "Iloj — Hansarmark"
 
-msgid "Chaque outil a sa page de présentation, puis un lien vers l'outil lui-même."
+#: outils/index.html
+msgid ""
+"Chaque outil a sa page de présentation, puis un lien vers l'outil lui-même."
 msgstr "Ĉiu ilo havas sian prezentan paĝon, poste ligilon al la ilo mem."
 
+#: outils/index.html
 msgid "Tous les outils"
 msgstr "Ĉiuj iloj"
 
+#: outils/kryptik/index.html
 msgid "Kryptik — stéganographie LSB dans le navigateur"
 msgstr "Kryptik — LSB-steganografio en la retumilo"
 
+#: outils/kryptik/index.html
 msgid "← Tous les outils"
 msgstr "← Ĉiuj iloj"
 
+#: outils/kryptik/index.html
 msgid "Kryptik"
 msgstr "Kryptik"
 
+#: outils/kryptik/index.html
 msgid "AES-256-GCM + PGP"
 msgstr "AES-256-GCM + PGP"
 
+#: outils/kryptik/index.html
 msgid "100 % navigateur"
 msgstr "100 % retumilo"
 
+#: outils/kryptik/index.html
 msgid "Multilingue"
 msgstr "Plurlingva"
 
-msgid "Cache un message secret dans une image. Kryptik range chaque bit du message dans le dernier bit des canaux rouge, vert et bleu des pixels opaques : à l'œil, l'image est identique. L'image et le texte ne quittent jamais la machine."
-msgstr "Kaŝas sekretan mesaĝon en bildo. Kryptik metas ĉiun biton de la mesaĝo en la lastan biton de la ruĝa, verda kaj blua kanaloj de la netravideblaj pikseloj: al la okulo, la bildo aspektas identa. La bildo kaj la teksto neniam forlasas la maŝinon."
+#: outils/kryptik/index.html
+msgid ""
+"Cache un message secret dans une image. Kryptik range chaque bit du message "
+"dans le dernier bit des canaux rouge, vert et bleu des pixels opaques : à "
+"l'œil, l'image est identique. L'image et le texte ne quittent jamais la "
+"machine."
+msgstr ""
+"Kaŝas sekretan mesaĝon en bildo. Kryptik metas ĉiun biton de la mesaĝo en la"
+" lastan biton de la ruĝa, verda kaj blua kanaloj de la netravideblaj "
+"pikseloj: al la okulo, la bildo aspektas identa. La bildo kaj la teksto "
+"neniam forlasas la maŝinon."
 
+#: outils/kryptik/index.html
 msgid "Ouvrir Kryptik ↗"
 msgstr "Malfermi Kryptik ↗"
 
+#: outils/kryptik/index.html
 msgid "Dépôt ↗"
 msgstr "Deponejo ↗"
 
+#: outils/kryptik/index.html
 msgid "Documentation complète ↗"
 msgstr "Kompleta dokumentaro ↗"
 
+#: outils/kryptik/index.html
 msgid "Comment ça marche"
 msgstr "Kiel ĝi funkcias"
 
-msgid "Onglet « Cacher » : choisis une image, écris ton message, ajoute si tu veux un mot de passe et/ou une signature PGP."
-msgstr "Langeto «Kaŝi»: elektu bildon, skribu vian mesaĝon, kaj se vi volas aldonu pasvorton kaj/aŭ PGP-subskribon."
+#: outils/kryptik/index.html
+msgid ""
+"Onglet « Cacher » : choisis une image, écris ton message, ajoute si tu veux "
+"un mot de passe et/ou une signature PGP."
+msgstr ""
+"Langeto «Kaŝi»: elektu bildon, skribu vian mesaĝon, kaj se vi volas aldonu "
+"pasvorton kaj/aŭ PGP-subskribon."
 
+#: outils/kryptik/index.html
 msgid "Clique sur « Cacher le message », puis enregistre l'image obtenue."
 msgstr "Alklaku «Kaŝi la mesaĝon», poste konservu la akiritan bildon."
 
-msgid "Envoie le fichier tel quel, comme document ou pièce jointe — jamais comme photo (une messagerie la recompresserait et détruirait le message)."
-msgstr "Sendu la dosieron tia, kia ĝi estas, kiel dokumenton aŭ kunsendaĵon — neniam kiel foton (mesaĝilo denove kunpremus ĝin kaj detruus la mesaĝon)."
+#: outils/kryptik/index.html
+msgid ""
+"Envoie le fichier tel quel, comme document ou pièce jointe — jamais comme "
+"photo (une messagerie la recompresserait et détruirait le message)."
+msgstr ""
+"Sendu la dosieron tia, kia ĝi estas, kiel dokumenton aŭ kunsendaĵon — neniam"
+" kiel foton (mesaĝilo denove kunpremus ĝin kaj detruus la mesaĝon)."
 
+#: outils/kryptik/index.html
 msgid "Le destinataire ouvre l'onglet « Révéler » et charge l'image."
 msgstr "La ricevanto malfermas la langeton «Malkaŝi» kaj ŝargas la bildon."
 
+#: outils/kryptik/index.html
 msgid "Fonctionnalités"
 msgstr "Funkcioj"
 
-msgid "Stéganographie LSB : le message est invisible à l'œil nu, sans altérer l'apparence de l'image."
-msgstr "LSB-steganografio: la mesaĝo estas nevidebla per nuda okulo, sen ŝanĝi la aspekton de la bildo."
+#: outils/kryptik/index.html
+msgid ""
+"Stéganographie LSB : le message est invisible à l'œil nu, sans altérer "
+"l'apparence de l'image."
+msgstr ""
+"LSB-steganografio: la mesaĝo estas nevidebla per nuda okulo, sen ŝanĝi la "
+"aspekton de la bildo."
 
-msgid "Chiffrement AES-256-GCM par mot de passe, clé dérivée par PBKDF2-SHA-256 (600 000 itérations, recommandation OWASP 2023), sel et IV aléatoires."
-msgstr "AES-256-GCM-ĉifrado per pasvorto, ŝlosilo derivita per PBKDF2-SHA-256 (600 000 iteracioj, rekomendo de OWASP 2023), hazardaj salo kaj IV."
+#: outils/kryptik/index.html
+msgid ""
+"Chiffrement AES-256-GCM par mot de passe, clé dérivée par PBKDF2-SHA-256 "
+"(600 000 itérations, recommandation OWASP 2023), sel et IV aléatoires."
+msgstr ""
+"AES-256-GCM-ĉifrado per pasvorto, ŝlosilo derivita per PBKDF2-SHA-256 (600 "
+"000 iteracioj, rekomendo de OWASP 2023), hazardaj salo kaj IV."
 
-msgid "Signature PGP (OpenPGP.js) : le destinataire prouve que le message vient de toi. Génération de paire de clés intégrée."
-msgstr "PGP-subskribo (OpenPGP.js): la ricevanto pruvas, ke la mesaĝo venas de vi. Integrita kreado de ŝlosilparo."
+#: outils/kryptik/index.html
+msgid ""
+"Signature PGP (OpenPGP.js) : le destinataire prouve que le message vient de "
+"toi. Génération de paire de clés intégrée."
+msgstr ""
+"PGP-subskribo (OpenPGP.js): la ricevanto pruvas, ke la mesaĝo venas de vi. "
+"Integrita kreado de ŝlosilparo."
 
-msgid "Transparence préservée : le canal alpha n'est jamais modifié, les PNG transparents gardent leur fond."
-msgstr "Travidebleco konservita: la alfa-kanalo neniam estas ŝanĝita, travideblaj PNG-oj konservas sian fonon."
+#: outils/kryptik/index.html
+msgid ""
+"Transparence préservée : le canal alpha n'est jamais modifié, les PNG "
+"transparents gardent leur fond."
+msgstr ""
+"Travidebleco konservita: la alfa-kanalo neniam estas ŝanĝita, travideblaj "
+"PNG-oj konservas sian fonon."
 
+#: outils/kryptik/index.html
 msgid "Vérification d'intégrité avant d'enregistrer en BMP, WebP ou TIFF."
 msgstr "Kontrolo de integreco antaŭ konservo kiel BMP, WebP aŭ TIFF."
 
+#: outils/kryptik/index.html
 msgid "Carte des pixels modifiés pour voir ce qui a changé."
 msgstr "Mapo de ŝanĝitaj pikseloj por vidi, kio ŝanĝiĝis."
 
+#: outils/kryptik/index.html
 msgid "Multilingue : français, anglais, espagnol, espéranto."
 msgstr "Plurlingva: franca, angla, hispana, Esperanto."
 
-msgid "100 % statique et privé : aucun serveur, aucun cookie, aucune requête réseau, CSP stricte."
-msgstr "100 % statika kaj privata: neniu servilo, neniu kuketo, neniu reta peto, strikta CSP."
+#: outils/kryptik/index.html
+msgid ""
+"100 % statique et privé : aucun serveur, aucun cookie, aucune requête "
+"réseau, CSP stricte."
+msgstr ""
+"100 % statika kaj privata: neniu servilo, neniu kuketo, neniu reta peto, "
+"strikta CSP."
 
+#: outils/kryptik/index.html
 msgid "Format technique"
 msgstr "Teknika formato"
 
-msgid "En-tête de 9 octets : KRY1, un octet de drapeaux (1 = chiffré, 2 = signé), la longueur sur 4 octets, puis les données."
-msgstr "Kapo de 9 bajtoj: KRY1, unu bajto de flagoj (1 = ĉifrita, 2 = subskribita), la longo en 4 bajtoj, poste la datumoj."
+#: outils/kryptik/index.html
+msgid ""
+"En-tête de 9 octets : KRY1, un octet de drapeaux (1 = chiffré, 2 = signé), "
+"la longueur sur 4 octets, puis les données."
+msgstr ""
+"Kapo de 9 bajtoj: KRY1, unu bajto de flagoj (1 = ĉifrita, 2 = subskribita), "
+"la longo en 4 bajtoj, poste la datumoj."
 
-msgid "Les bits sont écrits dans le bit de poids faible des canaux rouge, vert et bleu des pixels totalement opaques, pixel par pixel ; le canal alpha n'est jamais modifié."
-msgstr "La bitoj estas skribitaj en la malplej signifan biton de la ruĝa, verda kaj blua kanaloj de plene netravideblaj pikseloj, piksel post piksel; la alfa-kanalo neniam estas ŝanĝita."
+#: outils/kryptik/index.html
+msgid ""
+"Les bits sont écrits dans le bit de poids faible des canaux rouge, vert et "
+"bleu des pixels totalement opaques, pixel par pixel ; le canal alpha n'est "
+"jamais modifié."
+msgstr ""
+"La bitoj estas skribitaj en la malplej signifan biton de la ruĝa, verda kaj "
+"blua kanaloj de plene netravideblaj pikseloj, piksel post piksel; la alfa-"
+"kanalo neniam estas ŝanĝita."
 
-msgid "Capacité : 3 bits par pixel opaque. Une image de 1000 × 1000 pixels peut contenir environ 375 Ko de message."
-msgstr "Kapacito: 3 bitoj por netravidebla piksel. Bildo de 1000 × 1000 pikseloj povas enteni proksimume 375 Ko da mesaĝo."
+#: outils/kryptik/index.html
+msgid ""
+"Capacité : 3 bits par pixel opaque. Une image de 1000 × 1000 pixels peut "
+"contenir environ 375 Ko de message."
+msgstr ""
+"Kapacito: 3 bitoj por netravidebla piksel. Bildo de 1000 × 1000 pikseloj "
+"povas enteni proksimume 375 Ko da mesaĝo."
 
-msgid "Formats de sortie sans perte uniquement (PNG, BMP, WebP, TIFF), avec relecture et vérification avant enregistrement."
-msgstr "Nur senperdaj eligaj formatoj (PNG, BMP, WebP, TIFF), kun relegado kaj kontrolo antaŭ konservo."
+#: outils/kryptik/index.html
+msgid ""
+"Formats de sortie sans perte uniquement (PNG, BMP, WebP, TIFF), avec "
+"relecture et vérification avant enregistrement."
+msgstr ""
+"Nur senperdaj eligaj formatoj (PNG, BMP, WebP, TIFF), kun relegado kaj "
+"kontrolo antaŭ konservo."
 
+#: outils/kryptik/index.html
 msgid "Limites à connaître"
 msgstr "Limoj por koni"
 
-msgid "La stéganographie LSB cache le message à l'œil, pas à une analyse statistique : pour un secret important, mets toujours un mot de passe. Et n'envoie jamais l'image en mode « photo compressée »."
-msgstr "LSB-steganografio kaŝas la mesaĝon de la okulo, ne de statistika analizo: por grava sekreto, ĉiam metu pasvorton. Kaj neniam sendu la bildon en reĝimo «kunpremita foto»."
+#: outils/kryptik/index.html
+msgid ""
+"La stéganographie LSB cache le message à l'œil, pas à une analyse "
+"statistique : pour un secret important, mets toujours un mot de passe. Et "
+"n'envoie jamais l'image en mode « photo compressée »."
+msgstr ""
+"LSB-steganografio kaŝas la mesaĝon de la okulo, ne de statistika analizo: "
+"por grava sekreto, ĉiam metu pasvorton. Kaj neniam sendu la bildon en reĝimo"
+" «kunpremita foto»."
 
+#: outils/kryptik/index.html
 msgid "Questions fréquentes"
 msgstr "Oftaj demandoj"
 
+#: outils/kryptik/index.html
 msgid "Est-ce que Kryptik envoie mes données quelque part ?"
 msgstr "Ĉu Kryptik sendas miajn datumojn ien?"
 
-msgid "Non. Aucun serveur, aucun cookie, aucune requête réseau en dehors du chargement de la page et des fichiers de langue. Le chiffrement utilise Web Crypto, donc un contexte HTTPS ou localhost."
-msgstr "Ne. Neniu servilo, neniu kuketo, neniu reta peto krom la ŝargado de la paĝo kaj de la lingvaj dosieroj. La ĉifrado uzas Web Crypto, do necesas HTTPS aŭ localhost."
+#: outils/kryptik/index.html
+msgid ""
+"Non. Aucun serveur, aucun cookie, aucune requête réseau en dehors du "
+"chargement de la page et des fichiers de langue. Le chiffrement utilise Web "
+"Crypto, donc un contexte HTTPS ou localhost."
+msgstr ""
+"Ne. Neniu servilo, neniu kuketo, neniu reta peto krom la ŝargado de la paĝo "
+"kaj de la lingvaj dosieroj. La ĉifrado uzas Web Crypto, do necesas HTTPS aŭ "
+"localhost."
 
+#: outils/kryptik/index.html
 msgid "Pourquoi mon message est-il détruit après envoi ?"
 msgstr "Kial mia mesaĝo estas detruita post sendo?"
 
-msgid "Les messageries recompressent les images envoyées « comme des photos ». Envoie toujours le fichier comme document ou pièce jointe, sans recompression."
-msgstr "Mesaĝiloj denove kunpremas bildojn senditajn «kiel fotojn». Ĉiam sendu la dosieron kiel dokumenton aŭ kunsendaĵon, sen rekunpremo."
+#: outils/kryptik/index.html
+msgid ""
+"Les messageries recompressent les images envoyées « comme des photos ». "
+"Envoie toujours le fichier comme document ou pièce jointe, sans "
+"recompression."
+msgstr ""
+"Mesaĝiloj denove kunpremas bildojn senditajn «kiel fotojn». Ĉiam sendu la "
+"dosieron kiel dokumenton aŭ kunsendaĵon, sen rekunpremo."
 
+#: outils/kryptik/index.html
 msgid "Un mot de passe est-il vraiment nécessaire ?"
 msgstr "Ĉu pasvorto vere necesas?"
 
-msgid "Oui, pour un secret important : le LSB résiste à l'œil, pas à une analyse statistique des bits de poids faible. Le chiffrement AES-256-GCM rend les données indistinguables d'un bruit aléatoire."
-msgstr "Jes, por grava sekreto: LSB rezistas al la okulo, ne al statistika analizo de la malplej signifaj bitoj. AES-256-GCM-ĉifrado igas la datumojn nedistingeblaj de hazarda bruo."
+#: outils/kryptik/index.html
+msgid ""
+"Oui, pour un secret important : le LSB résiste à l'œil, pas à une analyse "
+"statistique des bits de poids faible. Le chiffrement AES-256-GCM rend les "
+"données indistinguables d'un bruit aléatoire."
+msgstr ""
+"Jes, por grava sekreto: LSB rezistas al la okulo, ne al statistika analizo "
+"de la malplej signifaj bitoj. AES-256-GCM-ĉifrado igas la datumojn "
+"nedistingeblaj de hazarda bruo."
 
+#: outils/kryptik/index.html
 msgid "À quoi sert la signature PGP ?"
 msgstr "Por kio utilas la PGP-subskribo?"
 
-msgid "Elle permet au destinataire de prouver que le message vient bien de ta clé, pas d'un imitateur. Kryptik intègre la génération de paire de clés et la vérification via OpenPGP.js."
-msgstr "Ĝi ebligas al la ricevanto pruvi, ke la mesaĝo efektive venas de via ŝlosilo, ne de imitanto. Kryptik integras kreadon de ŝlosilparo kaj kontrolon per OpenPGP.js."
+#: outils/kryptik/index.html
+msgid ""
+"Elle permet au destinataire de prouver que le message vient bien de ta clé, "
+"pas d'un imitateur. Kryptik intègre la génération de paire de clés et la "
+"vérification via OpenPGP.js."
+msgstr ""
+"Ĝi ebligas al la ricevanto pruvi, ke la mesaĝo efektive venas de via "
+"ŝlosilo, ne de imitanto. Kryptik integras kreadon de ŝlosilparo kaj "
+"kontrolon per OpenPGP.js."
+
+#: feuille-de-route.html
+msgid "Licence libre et code auditable."
+msgstr "Libera permesilo kaj kontrolebla kodo."
+
+#: index.html outils/index.html
+msgid "Stéganographie · Apache-2.0"
+msgstr "Steganografio · Apache-2.0"
+
+#: js/layout.js
+msgid "Licence MIT"
+msgstr "Permesilo MIT"
+
+#~ msgid "Licence libre (MIT de préférence) et code auditable."
+#~ msgstr "Libera permesilo (prefere MIT) kaj kontrolebla kodo."
+
+#~ msgid "Stéganographie · MIT"
+#~ msgstr "Steganografio · MIT"
+
+#~ msgid "texte source"
+#~ msgstr "fonta teksto"
