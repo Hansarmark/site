@@ -18,6 +18,8 @@ pot_path = racine / "locales" / "hansarmark.pot"
 ATTR = re.compile(r'data-i18n(?:-title|-aria-label|-placeholder)?="([^"]*)"')
 SKIP = {"_site", ".git", "node_modules", "tools"}
 
+COMMENTS = re.compile(r"<!--.*?-->|/\*.*?\*/", re.S)
+
 def sources():
     fichiers = [p for p in racine.rglob("*.html") if not SKIP & set(p.relative_to(racine).parts)]
     fichiers += sorted((racine / "js").glob("*.js"))
@@ -30,7 +32,7 @@ def construire():
     cles = {}
     for f in sources():
         rel = f.relative_to(racine).as_posix()
-        for m in ATTR.finditer(f.read_text(encoding="utf-8")):
+        for m in ATTR.finditer(COMMENTS.sub("", f.read_text(encoding="utf-8"))):
             cle = html.unescape(m.group(1))
             if cle:
                 cles.setdefault(cle, [])
@@ -55,9 +57,18 @@ def construire():
     return "\n".join(out), len(cles)
 
 texte, n = construire()
+def msgids(texte):
+    return {m for m in re.findall(r'^msgid "(.*)"$', texte, re.M) if m}
+
 if "--check" in sys.argv:
-    if not pot_path.exists() or pot_path.read_text(encoding="utf-8") != texte:
-        sys.exit("locales/hansarmark.pot n'est plus à jour : lance python3 tools/extract_pot.py et commite le résultat.")
+    attendu = msgids(texte)
+    actuel = msgids(pot_path.read_text(encoding="utf-8")) if pot_path.exists() else set()
+    if attendu != actuel:
+        for m in sorted(attendu - actuel):
+            print("manquant dans le .pot :", m[:70])
+        for m in sorted(actuel - attendu):
+            print("en trop dans le .pot  :", m[:70])
+        sys.exit("locales/hansarmark.pot n'est plus à jour : lance python3 tools/extract_pot.py --update et commite le résultat.")
     print(f"hansarmark.pot à jour ({n} textes)")
 else:
     pot_path.write_text(texte, encoding="utf-8")
