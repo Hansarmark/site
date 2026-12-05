@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- Hansarmark — © 2026 Hansarmark — MIT -->
+<html lang="fr" data-root="../../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="Kryptik cache un message secret dans une image, par stéganographie LSB, avec chiffrement et signature PGP optionnels.">
+<title data-i18n="Kryptik — stéganographie LSB dans le navigateur">Kryptik — stéganographie LSB dans le navigateur</title>
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../css/style.css">
+</head>
+<body data-page="outils">
+<div class="shell">
+<div id="site-nav"></div>
+<div class="main-col">
+<main class="content">
+<div class="prose">
+<p class="crumb"><a href="../" data-i18n="← Tous les outils">← Tous les outils</a></p>
+<h1 data-scramble data-i18n="Kryptik" data-i18n-title="Clique pour brouiller" title="Clique pour brouiller">Kryptik</h1>
+
+<div class="card">
+  <ul class="badges">
+    <li data-i18n="Licence Apache-2.0">Licence Apache-2.0</li>
+    <li data-i18n="AES-256-GCM + PGP">AES-256-GCM + PGP</li>
+    <li data-i18n="100 % navigateur">100 % navigateur</li>
+    <li data-i18n="Multilingue">Multilingue</li>
+  </ul>
+  <p data-i18n="Cache un message secret dans une image. Kryptik range chaque bit du message dans le dernier bit des canaux rouge, vert et bleu des pixels opaques : à l'œil, l'image est identique. L'image et le texte ne quittent jamais la machine.">Cache un message secret dans une image. Kryptik range chaque bit du message dans le dernier bit des canaux rouge, vert et bleu des pixels opaques : à l'œil, l'image est identique. L'image et le texte ne quittent jamais la machine.</p>
+  <div class="tool-links">
+    <a class="btn" href="https://hansarmark.github.io/Kryptik/index.html" rel="noopener" data-i18n="Ouvrir Kryptik ↗">Ouvrir Kryptik ↗</a>
+    <a class="btn alt" href="https://github.com/Hansarmark/Kryptik" rel="noopener" data-i18n="Dépôt ↗">Dépôt ↗</a>
+    <a class="btn" href="https://hansarmark.github.io/Kryptik/docs.html" rel="noopener" data-i18n="Documentation complète ↗">Documentation complète ↗</a>
+  </div>
+</div>
+
+<section aria-labelledby="k-fonctionne">
+  <h2 id="k-fonctionne" data-i18n="Comment ça marche">Comment ça marche</h2>
+  <ol>
+      <li data-i18n="Onglet « Cacher » : choisis une image, écris ton message, ajoute si tu veux un mot de passe et/ou une signature PGP.">Onglet « Cacher » : choisis une image, écris ton message, ajoute si tu veux un mot de passe et/ou une signature PGP.</li>
+      <li data-i18n="Clique sur « Cacher le message », puis enregistre l'image obtenue.">Clique sur « Cacher le message », puis enregistre l'image obtenue.</li>
+      <li data-i18n="Envoie le fichier tel quel, comme document ou pièce jointe — jamais comme photo (une messagerie la recompresserait et détruirait le message).">Envoie le fichier tel quel, comme document ou pièce jointe — jamais comme photo (une messagerie la recompresserait et détruirait le message).</li>
+      <li data-i18n="Le destinataire ouvre l'onglet « Révéler » et charge l'image.">Le destinataire ouvre l'onglet « Révéler » et charge l'image.</li>
+  </ol>
+</section>
+
+<section aria-labelledby="k-features">
+  <h2 id="k-features" data-i18n="Fonctionnalités">Fonctionnalités</h2>
+  <ul>
+      <li data-i18n="Stéganographie LSB : le message est invisible à l'œil nu, sans altérer l'apparence de l'image.">Stéganographie LSB : le message est invisible à l'œil nu, sans altérer l'apparence de l'image.</li>
+      <li data-i18n="Chiffrement AES-256-GCM par mot de passe, clé dérivée par PBKDF2-SHA-256 (600 000 itérations, recommandation OWASP 2023), sel et IV aléatoires.">Chiffrement AES-256-GCM par mot de passe, clé dérivée par PBKDF2-SHA-256 (600 000 itérations, recommandation OWASP 2023), sel et IV aléatoires.</li>
+      <li data-i18n="Signature PGP (OpenPGP.js) : le destinataire prouve que le message vient de toi. Génération de paire de clés intégrée.">Signature PGP (OpenPGP.js) : le destinataire prouve que le message vient de toi. Génération de paire de clés intégrée.</li>
+      <li data-i18n="Transparence préservée : le canal alpha n'est jamais modifié, les PNG transparents gardent leur fond.">Transparence préservée : le canal alpha n'est jamais modifié, les PNG transparents gardent leur fond.</li>
+      <li data-i18n="Vérification d'intégrité avant d'enregistrer en BMP, WebP ou TIFF.">Vérification d'intégrité avant d'enregistrer en BMP, WebP ou TIFF.</li>
+      <li data-i18n="Carte des pixels modifiés pour voir ce qui a changé.">Carte des pixels modifiés pour voir ce qui a changé.</li>
+      <li data-i18n="Multilingue : français, anglais, espagnol, espéranto.">Multilingue : français, anglais, espagnol, espéranto.</li>
+      <li data-i18n="100 % statique et privé : aucun serveur, aucun cookie, aucune requête réseau, CSP stricte.">100 % statique et privé : aucun serveur, aucun cookie, aucune requête réseau, CSP stricte.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="k-format">
+  <h2 id="k-format" data-i18n="Format technique">Format technique</h2>
+  <ul>
+      <li data-i18n="En-tête de 9 octets : KRY1, un octet de drapeaux (1 = chiffré, 2 = signé), la longueur sur 4 octets, puis les données.">En-tête de 9 octets : KRY1, un octet de drapeaux (1 = chiffré, 2 = signé), la longueur sur 4 octets, puis les données.</li>
+      <li data-i18n="Les bits sont écrits dans le bit de poids faible des canaux rouge, vert et bleu des pixels totalement opaques, pixel par pixel ; le canal alpha n'est jamais modifié.">Les bits sont écrits dans le bit de poids faible des canaux rouge, vert et bleu des pixels totalement opaques, pixel par pixel ; le canal alpha n'est jamais modifié.</li>
+      <li data-i18n="Capacité : 3 bits par pixel opaque. Une image de 1000 × 1000 pixels peut contenir environ 375 Ko de message.">Capacité : 3 bits par pixel opaque. Une image de 1000 × 1000 pixels peut contenir environ 375 Ko de message.</li>
+      <li data-i18n="Formats de sortie sans perte uniquement (PNG, BMP, WebP, TIFF), avec relecture et vérification avant enregistrement.">Formats de sortie sans perte uniquement (PNG, BMP, WebP, TIFF), avec relecture et vérification avant enregistrement.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="k-limites">
+  <h2 id="k-limites" data-i18n="Limites à connaître">Limites à connaître</h2>
+  <p data-i18n="La stéganographie LSB cache le message à l'œil, pas à une analyse statistique : pour un secret important, mets toujours un mot de passe. Et n'envoie jamais l'image en mode « photo compressée ».">La stéganographie LSB cache le message à l'œil, pas à une analyse statistique : pour un secret important, mets toujours un mot de passe. Et n'envoie jamais l'image en mode « photo compressée ».</p>
+</section>
+
+<section aria-labelledby="k-faq">
+  <h2 id="k-faq" data-i18n="Questions fréquentes">Questions fréquentes</h2>
+  <details>
+    <summary data-i18n="Est-ce que Kryptik envoie mes données quelque part ?">Est-ce que Kryptik envoie mes données quelque part ?</summary>
+    <p data-i18n="Non. Aucun serveur, aucun cookie, aucune requête réseau en dehors du chargement de la page et des fichiers de langue. Le chiffrement utilise Web Crypto, donc un contexte HTTPS ou localhost.">Non. Aucun serveur, aucun cookie, aucune requête réseau en dehors du chargement de la page et des fichiers de langue. Le chiffrement utilise Web Crypto, donc un contexte HTTPS ou localhost.</p>
+  </details>
+  <details>
+    <summary data-i18n="Pourquoi mon message est-il détruit après envoi ?">Pourquoi mon message est-il détruit après envoi ?</summary>
+    <p data-i18n="Les messageries recompressent les images envoyées « comme des photos ». Envoie toujours le fichier comme document ou pièce jointe, sans recompression.">Les messageries recompressent les images envoyées « comme des photos ». Envoie toujours le fichier comme document ou pièce jointe, sans recompression.</p>
+  </details>
+  <details>
+    <summary data-i18n="Un mot de passe est-il vraiment nécessaire ?">Un mot de passe est-il vraiment nécessaire ?</summary>
+    <p data-i18n="Oui, pour un secret important : le LSB résiste à l'œil, pas à une analyse statistique des bits de poids faible. Le chiffrement AES-256-GCM rend les données indistinguables d'un bruit aléatoire.">Oui, pour un secret important : le LSB résiste à l'œil, pas à une analyse statistique des bits de poids faible. Le chiffrement AES-256-GCM rend les données indistinguables d'un bruit aléatoire.</p>
+  </details>
+  <details>
+    <summary data-i18n="À quoi sert la signature PGP ?">À quoi sert la signature PGP ?</summary>
+    <p data-i18n="Elle permet au destinataire de prouver que le message vient bien de ta clé, pas d'un imitateur. Kryptik intègre la génération de paire de clés et la vérification via OpenPGP.js.">Elle permet au destinataire de prouver que le message vient bien de ta clé, pas d'un imitateur. Kryptik intègre la génération de paire de clés et la vérification via OpenPGP.js.</p>
+  </details>
+</section>
+</div>
+</main>
+<footer id="site-footer"></footer>
+</div>
+</div>
+<script src="../../js/i18n.js"></script>
+<script src="../../js/layout.js"></script>
+<script src="../../js/main.js"></script>
+</body>
+</html>

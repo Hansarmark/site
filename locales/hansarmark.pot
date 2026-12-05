@@ -1,0 +1,475 @@
+# Hansarmark — modèle de traduction (généré par tools/extract_pot.py, ne pas éditer à la main)
+msgid ""
+msgstr ""
+"Project-Id-Version: Hansarmark\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: \n"
+"X-Native-Name: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+
+#: contribuer.html
+msgid "Contribuer — Hansarmark"
+msgstr ""
+
+#: contribuer.html js/layout.js
+msgid "Contribuer"
+msgstr ""
+
+#: contribuer.html feuille-de-route.html index.html organisation.html outils/index.html outils/kryptik/index.html
+msgid "Clique pour brouiller"
+msgstr ""
+
+#: contribuer.html
+msgid "Chaque outil a son dépôt sur GitHub. Les contributions sont bienvenues : code, documentation, traductions, signalements de bug."
+msgstr ""
+
+#: contribuer.html
+msgid "GitHub Hansarmark ↗"
+msgstr ""
+
+#: contribuer.html
+msgid "Dépôt Kryptik ↗"
+msgstr ""
+
+#: contribuer.html
+msgid "Par où commencer"
+msgstr ""
+
+#: contribuer.html
+msgid "Code et bugs : ouvre une issue ou une pull request sur le dépôt de l'outil concerné."
+msgstr ""
+
+#: contribuer.html
+msgid "Failles de sécurité : pas d'issue publique, suis les instructions de CONTRIBUTING.md du dépôt."
+msgstr ""
+
+#: contribuer.html
+msgid "Le guide de contribution (CONTRIBUTING.md, à la racine du dépôt) explique comment signaler un bug, proposer une amélioration et vérifier tes changements en local."
+msgstr ""
+
+#: contribuer.html
+msgid "Traduire"
+msgstr ""
+
+#: contribuer.html
+msgid "Le français est la langue source : chaque texte français du site sert de clé. Pour ajouter une langue, copie locales/hansarmark.pot vers locales/<code>.po, renseigne l'en-tête (Language, X-Native-Name) et traduis les msgstr, à la main ou avec Poedit. La conversion en JSON se fait toute seule dans la CI (tools/po2json.py), et la langue apparaît dans le menu dès que son fichier .po est publié."
+msgstr ""
+
+#: contribuer.html
+msgid "Les variables se notent {nom} : garde-les telles quelles dans la traduction."
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Feuille de route — Hansarmark"
+msgstr ""
+
+#: feuille-de-route.html js/layout.js
+msgid "Feuille de route"
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Un projet à la fois : chaque outil est fini, documenté et testé avant que le suivant ne commence. Les objectifs peuvent bouger, les principes non."
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Fil des projets"
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Livré"
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Kryptik — stéganographie LSB"
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Cacher un message dans une image, chiffré AES-256-GCM et signable PGP, entièrement dans le navigateur. Livré avec doc, traductions et vérification d'intégrité."
+msgstr ""
+
+#: feuille-de-route.html
+msgid "En cours"
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Kryptik — téléversement de fichiers"
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Cacher un fichier (texte, archive…) et pas seulement du texte tapé. Amélioration de l'accessibilité de la documentation sur mobile."
+msgstr ""
+
+#: feuille-de-route.html index.html outils/index.html
+msgid "À venir"
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Collectivisation d'outils opensource"
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Reprendre des outils existants, libres mais délaissés : documentation, maintenance, traductions, empaquetage statique. Les candidats sont étudiés un par un."
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Piste"
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Nouvel outil de protection"
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Même recette : local, statique, auditable, sans compte. Le domaine n'est pas encore arrêté."
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Ce qu'un projet doit respecter pour entrer"
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Fonctionne en local : aucune donnée ne quitte la machine."
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Licence libre (MIT de préférence) et code auditable."
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Statique : aucun backend, aucun cookie, CSP stricte."
+msgstr ""
+
+#: feuille-de-route.html
+msgid "Documenté et traduisible : README complet, textes extractibles pour les traductions."
+msgstr ""
+
+#: index.html
+msgid "Hansarmark — Outils de protection et de sécurité"
+msgstr ""
+
+#: index.html
+msgid "Hansarmark"
+msgstr ""
+
+#: index.html
+msgid "Hansarmark produit des outils libres qui permettent de se protéger et de sécuriser, et collectivise progressivement des outils existants en opensource. Chaque outil fonctionne localement, dans ton navigateur : tes données ne quittent jamais ta machine."
+msgstr ""
+
+#: index.html
+msgid "Découvrir nos outils"
+msgstr ""
+
+#: index.html
+msgid "Le projet"
+msgstr ""
+
+#: index.html
+msgid "Nos outils"
+msgstr ""
+
+#: index.html outils/index.html
+msgid "Stéganographie · MIT"
+msgstr ""
+
+#: index.html outils/index.html
+msgid "Cache un message secret dans une image. Chiffrement AES-256-GCM par mot de passe, signature PGP optionnelle, tout dans le navigateur."
+msgstr ""
+
+#: index.html outils/index.html
+msgid "Explications"
+msgstr ""
+
+#: index.html outils/index.html
+msgid "Ouvrir l'outil ↗"
+msgstr ""
+
+#: index.html outils/index.html
+msgid "Collectivisation d'outils existants"
+msgstr ""
+
+#: index.html outils/index.html
+msgid "Reprise et maintien d'outils opensource utiles à la protection du quotidien. Cet emplacement attend le prochain projet."
+msgstr ""
+
+#: index.html outils/index.html
+msgid "Voir la feuille de route"
+msgstr ""
+
+#: organisation.html
+msgid "L'organisation — Hansarmark"
+msgstr ""
+
+#: organisation.html js/layout.js
+msgid "L'organisation"
+msgstr ""
+
+#: organisation.html
+msgid "Se protéger ne devrait pas dépendre de personnes en qui tu n'as aucune raison de faire confiance. Hansarmark construit et rassemble des outils de protection et de sécurité qui tournent localement, dont le code est lisible et la licence libre."
+msgstr ""
+
+#: organisation.html
+msgid "D'où vient le nom ?"
+msgstr ""
+
+#: organisation.html
+msgid "Hansarmark, c'est l'idée des marchés de la Hanse. La Hanse était une alliance de villes marchandes du nord de l'Europe : nulle part, mais partout où passaient les routes du commerce. Ce qui faisait tenir ces marchés, ce n'était pas une forteresse : c'étaient des règles communes, des comptoirs, et la confiance entre gens qui ne se connaissaient pas toujours."
+msgstr ""
+
+#: organisation.html
+msgid "la ligue marchande : un réseau d'égaux, sans chef, qui protège ses routes et partage ses règles. C'est l'esprit de l'opensource."
+msgstr ""
+
+#: organisation.html
+msgid "le marché, la place d'échange : un endroit où l'on vient chercher de quoi se protéger, sans payer de sa vie privée."
+msgstr ""
+
+#: organisation.html
+msgid "Aujourd'hui, les routes commerciales sont numériques, et ce qui s'y échange ce sont tes données. Hansarmark veut être ce comptoir : une place où l'on trouve des outils de protection honnêtes, gratuits, libres, qui t'appartiennent."
+msgstr ""
+
+#: organisation.html
+msgid "Notre mission"
+msgstr ""
+
+#: organisation.html
+msgid "Produire des outils qui permettent de se protéger et de sécuriser, sans serveur, sans compte, sans collecte."
+msgstr ""
+
+#: organisation.html
+msgid "Collectiviser (à venir) des outils opensource déjà existants : les reprendre, les documenter, les maintenir, les rendre accessibles."
+msgstr ""
+
+#: organisation.html
+msgid "Principes"
+msgstr ""
+
+#: organisation.html
+msgid "Tout en local : tes données ne quittent pas ta machine."
+msgstr ""
+
+#: organisation.html
+msgid "Libre, auditable par tout le monde."
+msgstr ""
+
+#: organisation.html
+msgid "Statique : pas de backend, pas de cookie, pas de traceur."
+msgstr ""
+
+#: organisation.html
+msgid "Accessible : multilingue, utilisable sur mobile."
+msgstr ""
+
+#: js/i18n.js
+msgid "texte source"
+msgstr ""
+
+#: js/layout.js
+msgid "collectivisation · opensource"
+msgstr ""
+
+#: js/layout.js
+msgid "Menu"
+msgstr ""
+
+#: js/layout.js
+msgid "Navigation principale"
+msgstr ""
+
+#: js/layout.js
+msgid "Accueil"
+msgstr ""
+
+#: js/layout.js outils/index.html
+msgid "Outils"
+msgstr ""
+
+#: js/layout.js
+msgid "Des outils qui tournent chez toi, pas chez nous. 100 % statique, 100 % libre."
+msgstr ""
+
+#: js/layout.js
+msgid "Langue"
+msgstr ""
+
+#: js/layout.js outils/kryptik/index.html
+msgid "Licence Apache-2.0"
+msgstr ""
+
+#: js/layout.js
+msgid "Site statique, sans cookie, sans traceur."
+msgstr ""
+
+#: outils/index.html
+msgid "Outils — Hansarmark"
+msgstr ""
+
+#: outils/index.html
+msgid "Chaque outil a sa page de présentation, puis un lien vers l'outil lui-même."
+msgstr ""
+
+#: outils/index.html
+msgid "Tous les outils"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Kryptik — stéganographie LSB dans le navigateur"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "← Tous les outils"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Kryptik"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "AES-256-GCM + PGP"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "100 % navigateur"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Multilingue"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Cache un message secret dans une image. Kryptik range chaque bit du message dans le dernier bit des canaux rouge, vert et bleu des pixels opaques : à l'œil, l'image est identique. L'image et le texte ne quittent jamais la machine."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Ouvrir Kryptik ↗"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Dépôt ↗"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Documentation complète ↗"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Comment ça marche"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Onglet « Cacher » : choisis une image, écris ton message, ajoute si tu veux un mot de passe et/ou une signature PGP."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Clique sur « Cacher le message », puis enregistre l'image obtenue."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Envoie le fichier tel quel, comme document ou pièce jointe — jamais comme photo (une messagerie la recompresserait et détruirait le message)."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Le destinataire ouvre l'onglet « Révéler » et charge l'image."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Fonctionnalités"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Stéganographie LSB : le message est invisible à l'œil nu, sans altérer l'apparence de l'image."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Chiffrement AES-256-GCM par mot de passe, clé dérivée par PBKDF2-SHA-256 (600 000 itérations, recommandation OWASP 2023), sel et IV aléatoires."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Signature PGP (OpenPGP.js) : le destinataire prouve que le message vient de toi. Génération de paire de clés intégrée."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Transparence préservée : le canal alpha n'est jamais modifié, les PNG transparents gardent leur fond."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Vérification d'intégrité avant d'enregistrer en BMP, WebP ou TIFF."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Carte des pixels modifiés pour voir ce qui a changé."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Multilingue : français, anglais, espagnol, espéranto."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "100 % statique et privé : aucun serveur, aucun cookie, aucune requête réseau, CSP stricte."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Format technique"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "En-tête de 9 octets : KRY1, un octet de drapeaux (1 = chiffré, 2 = signé), la longueur sur 4 octets, puis les données."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Les bits sont écrits dans le bit de poids faible des canaux rouge, vert et bleu des pixels totalement opaques, pixel par pixel ; le canal alpha n'est jamais modifié."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Capacité : 3 bits par pixel opaque. Une image de 1000 × 1000 pixels peut contenir environ 375 Ko de message."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Formats de sortie sans perte uniquement (PNG, BMP, WebP, TIFF), avec relecture et vérification avant enregistrement."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Limites à connaître"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "La stéganographie LSB cache le message à l'œil, pas à une analyse statistique : pour un secret important, mets toujours un mot de passe. Et n'envoie jamais l'image en mode « photo compressée »."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Questions fréquentes"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Est-ce que Kryptik envoie mes données quelque part ?"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Non. Aucun serveur, aucun cookie, aucune requête réseau en dehors du chargement de la page et des fichiers de langue. Le chiffrement utilise Web Crypto, donc un contexte HTTPS ou localhost."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Pourquoi mon message est-il détruit après envoi ?"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Les messageries recompressent les images envoyées « comme des photos ». Envoie toujours le fichier comme document ou pièce jointe, sans recompression."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Un mot de passe est-il vraiment nécessaire ?"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Oui, pour un secret important : le LSB résiste à l'œil, pas à une analyse statistique des bits de poids faible. Le chiffrement AES-256-GCM rend les données indistinguables d'un bruit aléatoire."
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "À quoi sert la signature PGP ?"
+msgstr ""
+
+#: outils/kryptik/index.html
+msgid "Elle permet au destinataire de prouver que le message vient bien de ta clé, pas d'un imitateur. Kryptik intègre la génération de paire de clés et la vérification via OpenPGP.js."
+msgstr ""

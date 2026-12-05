@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!-- Hansarmark — © 2026 Hansarmark — MIT -->
+<html lang="fr" data-root="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="Contribuer à Hansarmark : code, traductions, idées.">
+<title data-i18n="Contribuer — Hansarmark">Contribuer — Hansarmark</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contribuer">
+<div class="shell">
+<div id="site-nav"></div>
+<div class="main-col">
+<main class="content">
+<div class="prose">
+<h1 class="page" data-scramble data-i18n="Contribuer" data-i18n-title="Clique pour brouiller" title="Clique pour brouiller">Contribuer</h1>
+
+<div class="card">
+  <p data-i18n="Chaque outil a son dépôt sur GitHub. Les contributions sont bienvenues : code, documentation, traductions, signalements de bug.">Chaque outil a son dépôt sur GitHub. Les contributions sont bienvenues : code, documentation, traductions, signalements de bug.</p>
+  <div class="tool-links">
+    <a class="btn" href="https://github.com/Hansarmark" rel="noopener" data-i18n="GitHub Hansarmark ↗">GitHub Hansarmark ↗</a>
+    <a class="btn alt" href="https://github.com/Hansarmark/Kryptik" rel="noopener" data-i18n="Dépôt Kryptik ↗">Dépôt Kryptik ↗</a>
+  </div>
+</div>
+
+<section aria-labelledby="c-t">
+  <h2 id="c-t" data-i18n="Par où commencer">Par où commencer</h2>
+  <ul>
+    <li data-i18n="Code et bugs : ouvre une issue ou une pull request sur le dépôt de l'outil concerné.">Code et bugs : ouvre une issue ou une pull request sur le dépôt de l'outil concerné.</li>
+    <li data-i18n="Failles de sécurité : pas d'issue publique, suis les instructions de CONTRIBUTING.md du dépôt.">Failles de sécurité : pas d'issue publique, suis les instructions de CONTRIBUTING.md du dépôt.</li>
+    <li data-i18n="Le guide de contribution (CONTRIBUTING.md, à la racine du dépôt) explique comment signaler un bug, proposer une amélioration et vérifier tes changements en local.">Le guide de contribution (CONTRIBUTING.md, à la racine du dépôt) explique comment signaler un bug, proposer une amélioration et vérifier tes changements en local.</li>
+  </ul>
+</section>
+
+<section aria-labelledby="c-l">
+  <h2 id="c-l" data-i18n="Traduire">Traduire</h2>
+  <p data-i18n="Le français est la langue source : chaque texte français du site sert de clé. Pour ajouter une langue, copie locales/hansarmark.pot vers locales/&lt;code&gt;.po, renseigne l'en-tête (Language, X-Native-Name) et traduis les msgstr, à la main ou avec Poedit. La conversion en JSON se fait toute seule dans la CI (tools/po2json.py), et la langue apparaît dans le menu dès que son fichier .po est publié.">Le français est la langue source : chaque texte français du site sert de clé. Pour ajouter une langue, copie locales/hansarmark.pot vers locales/&lt;code&gt;.po, renseigne l'en-tête (Language, X-Native-Name) et traduis les msgstr, à la main ou avec Poedit. La conversion en JSON se fait toute seule dans la CI (tools/po2json.py), et la langue apparaît dans le menu dès que son fichier .po est publié.</p>
+  <p data-i18n="Les variables se notent {nom} : garde-les telles quelles dans la traduction.">Les variables se notent {nom} : garde-les telles quelles dans la traduction.</p>
+</section>
+</div>
+</main>
+<footer id="site-footer"></footer>
+</div>
+</div>
+<script src="js/i18n.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
