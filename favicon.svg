@@ -2,11 +2,13 @@
 <!-- Hansarmark site — © 2026 Hansarmark — MIT -->
 
 <svg
-   viewBox="0 0 9 9"
+   viewBox="0 0 48 48"
    version="1.1"
    id="svg2"
    sodipodi:docname="favicon.svg"
    inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   width="48"
+   height="48"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -23,136 +25,233 @@
      inkscape:pagecheckerboard="1"
      inkscape:deskcolor="#505050"
      showguides="true"
-     inkscape:lockguides="true"
-     inkscape:zoom="74.34"
-     inkscape:cx="4.2305623"
-     inkscape:cy="4.8829701"
+     inkscape:lockguides="false"
+     inkscape:zoom="8"
+     inkscape:cx="9.9375"
+     inkscape:cy="48.625"
      inkscape:window-width="1920"
-     inkscape:window-height="1043"
+     inkscape:window-height="1011"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
      inkscape:current-layer="svg2">
     <sodipodi:guide
-       position="-0.91125488,4.5011597"
-       orientation="0,-1"
+       position="0,36.573242"
+       orientation="-1,0"
+       id="guide1"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="-14.146484,48"
+       orientation="0,1"
+       id="guide2"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="24.98584,0"
+       orientation="0,1"
+       id="guide3"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="48,31.583008"
+       orientation="-1,0"
        id="guide4"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="2.003028,7.5782439"
-       orientation="1,0"
+       position="2.5,26.386231"
+       orientation="-1,0"
        id="guide5"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="7.9406195,7.9403268"
-       orientation="0.70710678,-0.70710678"
+       position="-8.324707,45.5"
+       orientation="0,1"
        id="guide6"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="2.081153,7.0025523"
-       orientation="0,-1"
+       position="23.76416,2.5"
+       orientation="0,1"
        id="guide7"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="1.25494,1.9953253"
-       orientation="0,-1"
+       position="45.5,22.500488"
+       orientation="-1,0"
        id="guide8"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="6.9906323,7.5480094"
-       orientation="1,0"
+       position="42.719193,41.845961"
+       orientation="-0.70710678,-0.70710678"
        id="guide9"
-       inkscape:locked="true" />
+       inkscape:locked="false" />
     <sodipodi:guide
-       position="4.1534324,4.8586432"
+       position="45.464844,35.566406"
        orientation="-0.70710678,-0.70710678"
        id="guide10"
-       inkscape:locked="true" />
+       inkscape:locked="false" />
     <sodipodi:guide
-       position="3.0056627,7.7455174"
-       orientation="1,0"
+       position="9.2725372,5.7003632"
+       orientation="-0.70710678,-0.70710678"
        id="guide11"
-       inkscape:locked="true" />
+       inkscape:locked="false" />
     <sodipodi:guide
-       position="6.0016741,7.6408171"
-       orientation="1,0"
+       position="8.0254364,3.4112091"
+       orientation="-0.70710678,-0.70710678"
        id="guide12"
-       inkscape:locked="true" />
+       inkscape:locked="false" />
     <sodipodi:guide
-       position="-0.61415947,5.4993322"
-       orientation="0,-1"
+       position="24,26.899354"
+       orientation="-1,0"
        id="guide13"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="1.9675333,4.0057633"
-       orientation="0,-1"
+       position="17.589281,24"
+       orientation="0,1"
        id="guide14"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="4.0075198,6.7568794"
-       orientation="1,0"
+       position="17.591698,30.238085"
+       orientation="-0.70710678,-0.70710678"
        id="guide15"
-       inkscape:locked="true" />
+       inkscape:locked="false" />
     <sodipodi:guide
-       position="8.2198661,7.6531671"
-       orientation="-0.70710678,-0.70710678"
+       position="29.870428,29.857256"
+       orientation="0.70710678,-0.70710678"
        id="guide16"
-       inkscape:locked="true" />
+       inkscape:locked="false" />
     <sodipodi:guide
-       position="0.8249323,1.331766"
-       orientation="-0.70710678,-0.70710678"
+       position="12.676823,37.381"
+       orientation="0,1"
        id="guide17"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="2.434042,4.4506367"
-       orientation="0.70710678,-0.70710678"
+       position="10.619,28.469283"
+       orientation="-1,0"
        id="guide18"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="5.1643461,3.176257"
-       orientation="0.70710678,-0.70710678"
+       position="37.386,27.880602"
+       orientation="-1,0"
        id="guide19"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="0.49180328,9.1405152"
-       orientation="1,0"
+       position="15.972,34.724441"
+       orientation="-1,0"
        id="guide20"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="8.4906506,7.7262606"
-       orientation="1,0"
+       position="32.032,34.60485"
+       orientation="-1,0"
        id="guide21"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="-0.10625549,8.4971275"
-       orientation="0,-1"
+       position="11.552072,10.614"
+       orientation="0,1"
        id="guide22"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="0.066461139,0.50651347"
-       orientation="0,-1"
+       position="21.181763,21.321"
+       orientation="0,1"
        id="guide23"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="7.828189,7.3307871"
-       orientation="-0.70710678,-0.70710678"
+       position="20.090784,29.351"
+       orientation="0,1"
        id="guide24"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
     <sodipodi:guide
-       position="1.1389417,1.6893205"
-       orientation="-0.70710678,-0.70710678"
+       position="20.713084,26.675"
+       orientation="0,1"
        id="guide25"
-       inkscape:locked="true" />
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="21.325,28.306834"
+       orientation="-1,0"
+       id="guide26"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="26.679,24.286865"
+       orientation="-1,0"
+       id="guide27"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="17.508545,33.366"
+       orientation="0,1"
+       id="guide28"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="25.328613,15.968"
+       orientation="0,1"
+       id="guide29"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="46.754,36.027344"
+       orientation="0.70710678,-0.70710678"
+       id="guide30"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
+    <sodipodi:guide
+       position="1.25,11.953"
+       orientation="0.70710678,-0.70710678"
+       id="guide31"
+       inkscape:locked="false"
+       inkscape:label=""
+       inkscape:color="rgb(0,134,229)" />
   </sodipodi:namedview>
   <path
      fill="#0a0a0a"
      stroke="#c12627"
-     stroke-width=".5"
-     d="M.25.25h6.5l2 2v6.5h-6.5l-2-2z"
-     id="path1" />
+     stroke-width="0.5"
+     d="m 1.25,1.25 h 34.797388 l 10.70689,10.706889 V 46.754278 H 11.956889 L 1.25,36.047388 Z"
+     id="path1"
+     style="stroke-width:2.5;stroke-dasharray:none"
+     sodipodi:insensitive="true" />
   <path
-     style="fill:#c12627;fill-opacity:1;stroke-width:6"
-     d="M 2,2 H 3 V 3.5 H 4 V 4 H 6 V 3.5 2 H 7 V 4.5 7 H 6 V 5 H 4 V 4.5 H 3 V 7 H 2 V 4.5 Z"
+     style="fill:#c12627;fill-opacity:1;stroke-width:6.00002"
+     d="m 10.618527,10.618527 h 5.353445 V 14.634 18.648695 L 21.325,18.649 l 4.17e-4,2.676 5.353583,2.09e-4 5.353306,2.08e-4 V 18.648695 10.618527 H 37.38575 V 24.002138 37.38575 H 32.032306 V 32.032 26.678861 l -5.353445,6.9e-5 -5.353444,7e-5 V 24.002138 H 15.971972 V 37.38575 L 10.618527,37.386 V 24.002138 Z"
      id="path3"
-     sodipodi:nodetypes="cccccccccccccccccccc" />
+     sodipodi:nodetypes="cccccccccccccccccccccccc" />
 </svg>
